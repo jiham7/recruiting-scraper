@@ -1,0 +1,8 @@
+Rank,Name,LinkedIn URL,Current Role,Location,Classification,Final Score,Technical Verification,Employer Verification,Career Trajectory,Code Quality,Education,Summary,Strengths,Concerns
+1,Test Candidate 1,https://linkedin.com/in/candidate-0,Senior Frontend Engineer at Coinbase,"San Francisco, CA",MID,59.5,30,90,70,40,90,Test Candidate 1 scored 59.5/100 based on rule-based evaluation.,,
+2,Test Candidate 4,https://linkedin.com/in/candidate-3,Senior Software Engineer at Meta,"San Francisco, CA",MID,59.5,30,90,70,40,90,Test Candidate 4 scored 59.5/100 based on rule-based evaluation.,,
+3,Test Candidate 3,https://linkedin.com/in/candidate-2,Software Engineer III at Google,"San Francisco, CA",MID,54.5,30,90,50,40,90,Test Candidate 3 scored 54.5/100 based on rule-based evaluation.,,
+4,Test Candidate 5,https://linkedin.com/in/candidate-4,Frontend Engineer at Alchemy,"San Francisco, CA",MID,50.8,30,75,50,40,90,Test Candidate 5 scored 50.8/100 based on rule-based evaluation.,,
+5,Test Candidate 6,https://linkedin.com/in/candidate-5,Senior Developer at Jump Crypto,"San Francisco, CA",HARD_PASS,47.0,30,40,70,40,90,Test Candidate 6 scored 47.0/100 based on rule-based evaluation.,,
+6,Test Candidate 2,https://linkedin.com/in/candidate-1,Staff Engineer at Stripe,"San Francisco, CA",HARD_PASS,0,30,90,70,40,90,Test Candidate 2 scored 0.0/100 based on rule-based evaluation.,,
+7,Test Candidate 7,https://linkedin.com/in/candidate-6,CTO at Unknown Startup,"San Francisco, CA",HARD_PASS,0,30,40,50,40,90,Test Candidate 7 scored 0.0/100 based on rule-based evaluation.,,

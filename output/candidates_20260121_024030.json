@@ -1,0 +1,669 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer",
+    "generated_at": "2026-01-21T02:40:30.372871",
+    "total_evaluated": 10,
+    "solid_count": 0,
+    "mid_count": 5,
+    "hard_pass_count": 5
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Karthick Murukesan Ph.D.",
+      "linkedin_url": "https://www.linkedin.com/in/karthick-murukesan",
+      "headline": "University of Cambridge - Ph.D. I TSMC,Taiwan I IIT-B",
+      "current_role": "Unknown at Power Integrations",
+      "location": "San Jose, California, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 69.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 75,
+          "weighted": 22.5
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 86,
+          "weighted": 4.3
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Karthick Murukesan is a highly accomplished semiconductor technologist with a strong academic background and significant industry experience. However, his skills and experience do not align well with the specific requirements of a Frontend Engineer role focused on real-time data visualization and web technologies.",
+      "strengths": [
+        "Strong technical background in semiconductors",
+        "Proven track record of innovation and patents",
+        "Solid educational foundation"
+      ],
+      "concerns": [
+        "Lack of relevant frontend development skills",
+        "No experience with real-time dashboards or web technologies",
+        "Limited evidence of coding and software development expertise"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Mani T",
+      "linkedin_url": "https://www.linkedin.com/in/mani-t9848",
+      "headline": "Senior Java Full Stack Developer | AI \u2022 langchain \u2022 Spring Boot \u2022 Angular/React \u2022 AWS & Terraform \u2022 Microservices . SQL | GC Holder | Open to C2C, 1099, W2, Full Time positions",
+      "current_role": "Unknown at Fannie Mae",
+      "location": "Charlotte, North Carolina, United States",
+      "is_open_to_work": true,
+      "classification": "MID",
+      "final_score": 64.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 55,
+          "weighted": 16.5
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Mani T has a strong background in full-stack development with reputable employers, but lacks specific experience with the technologies and domain expertise required for the Frontend Engineer role focused on real-time data and financial dashboards.",
+      "strengths": [
+        "Strong full-stack development experience",
+        "Experience with reputable companies",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lacks specific experience with required technologies like WebSocket and D3.js",
+        "Limited domain experience in financial data visualization",
+        "No verifiable code contributions or projects related to the role"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Abhishek Gokula",
+      "linkedin_url": "https://www.linkedin.com/in/abhishek-gokula-283a33a4",
+      "headline": "Senior Java Fullstack Developer | Cloud-Native Software Engineer | Microservices & Devops Enthusiast | Spring Boot | Angular | React |Kafka | Kubernetes | AWS/GCP",
+      "current_role": "Unknown at Circle K",
+      "location": "Frisco, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 57.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 45,
+          "weighted": 13.5
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Abhishek Gokula has a strong background in full-stack development with experience in cloud-native applications. However, his experience does not align closely with the specific requirements of the Frontend Engineer role, particularly in real-time data processing and financial data visualization.",
+      "strengths": [
+        "Strong full-stack development skills",
+        "Experience with cloud platforms",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of specific experience with real-time dashboards",
+        "Limited exposure to financial/trading data visualization",
+        "No evidence of contributions to open-source projects"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Lin Ma",
+      "linkedin_url": "https://www.linkedin.com/in/lin-ma-b782909",
+      "headline": "Staff Software Engineer and Machine Learning Scientist at Google",
+      "current_role": "Unknown at Google",
+      "location": "Mountain View, California, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 57.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 100,
+          "weighted": 25.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Lin Ma has a strong background with top-tier tech companies but lacks specific experience in frontend engineering and real-time systems required for this role. Their skills and domain experience do not align closely with the job requirements.",
+      "strengths": [
+        "Experience at top-tier tech companies",
+        "Strong career progression",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of specific frontend and real-time system experience",
+        "No public code contributions",
+        "Limited domain experience in trading or DeFi"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Gabriel Ortega Rosero",
+      "linkedin_url": "https://www.linkedin.com/in/gabriel-ortega-rosero",
+      "headline": "Full Stack Developer",
+      "current_role": "Unknown at Titan Intake",
+      "location": "Medell\u00edn, Antioquia, Colombia",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 53.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Gabriel Ortega Rosero has relevant experience with JavaScript and React, and has worked at reputable companies like PayPal. However, there is limited evidence of specific technical achievements or domain experience in real-time dashboards or DeFi protocols.",
+      "strengths": [
+        "Experience with reputable companies",
+        "Solid educational background",
+        "Familiarity with JavaScript and React"
+      ],
+      "concerns": [
+        "Lack of specific technical metrics",
+        "No verifiable code quality or contributions",
+        "Limited domain experience in real-time systems or DeFi"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Ricardo Torres",
+      "linkedin_url": "https://www.linkedin.com/in/ricardo-torres-96075471",
+      "headline": "Technical Leader",
+      "current_role": "Unknown at Veeam Software",
+      "location": "Colorado Springs, Colorado, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 47.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Ricardo Torres has a solid educational background and experience with reputable companies, but lacks specific experience and skills directly related to the role's requirements. The candidate's experience does not clearly align with the technical demands of building real-time dashboards or handling high-frequency data updates.",
+      "strengths": [
+        "Experience with reputable companies",
+        "Solid educational background",
+        "Open-source advocacy"
+      ],
+      "concerns": [
+        "Lack of specific technical metrics",
+        "No evidence of relevant domain experience",
+        "Short tenure in roles"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Golda Velez",
+      "linkedin_url": "https://www.linkedin.com/in/goldavelez",
+      "headline": "Sr Software Engineer getting the AIs to work for us.  \n\nWriting at GoldaVelez.org.  Passion projects: LinkedTrust.us and RaisetheVoices.org.  \n\nThe bar I hang out in is called \u201cBluesky\u201d",
+      "current_role": "Unknown at You.com",
+      "location": "Tucson, Arizona, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 34.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 25,
+          "weighted": 6.2
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Golda Velez has a strong educational background and stable career tenure but lacks specific technical metrics and verifiable contributions to match the role's requirements. The candidate's experience does not align closely with the specific skills and domain expertise needed for the Frontend Engineer role.",
+      "strengths": [
+        "Strong educational foundation",
+        "Stable career tenure",
+        "Broad technical experience"
+      ],
+      "concerns": [
+        "Lack of specific technical metrics",
+        "Unverifiable employer entities",
+        "No evidence of relevant domain experience"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Jamie Wheeler",
+      "linkedin_url": "https://www.linkedin.com/in/wheelerjamier",
+      "headline": "Director - Artificial Intelligence & Analytics",
+      "current_role": "Unknown at The Data Institute, University of San Francisco",
+      "location": "Manassas, Virginia, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 29.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 43,
+          "weighted": 10.8
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Jamie Wheeler lacks the specific technical skills and experience required for the Frontend Engineer role, particularly in areas like React, WebSocket, and real-time data processing. The candidate's background is more aligned with data analytics and AI strategy rather than frontend development.",
+      "strengths": [
+        "Strong educational background",
+        "Stable career tenure",
+        "Experience in data analytics"
+      ],
+      "concerns": [
+        "Lack of relevant technical skills",
+        "No verifiable technical output",
+        "No experience with real-time dashboards or trading systems"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Scott Caldwell, PE",
+      "linkedin_url": "https://www.linkedin.com/in/scott-caldwell-pe-8bbb3555",
+      "headline": "Civil Engineering Owner @ Caldwell Design & Engineering | P.E.",
+      "current_role": "Unknown at Caldwell Design & Engineering",
+      "location": "Georgetown, Tennessee, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 6.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Employer Entity Verification": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 15,
+          "weighted": 3.8
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Scott Caldwell's experience and skills are focused on civil engineering, with no relevant experience or skills in software development, particularly in frontend engineering or the technologies required for this role.",
+      "strengths": [
+        "Stable career in civil engineering",
+        "Strong educational background in engineering"
+      ],
+      "concerns": [
+        "No relevant software development experience",
+        "Lack of skills in required technologies for the role"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Aleya Harris",
+      "linkedin_url": "https://www.linkedin.com/in/aleyaharris",
+      "headline": "TEDx Speaker | Helping Experts Become Paid Transformational Speakers & Book Stages Consistently | Spark the Stage & Spark the Pitch Creator | Award-Winning Speaker & Bestselling Author | Strategic Storyteller",
+      "current_role": "Unknown at The Evolution Collective Inc.",
+      "location": "Los Angeles Metropolitan Area",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 2.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Employer Entity Verification": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Aleya Harris is not a fit for the Frontend Engineer role as her experience and skills are centered around public speaking and storytelling, with no technical background in software development or engineering.",
+      "strengths": [
+        "Public speaking",
+        "Storytelling",
+        "Business strategy"
+      ],
+      "concerns": [
+        "No technical experience",
+        "No relevant skills for the role"
+      ]
+    }
+  ]
+}

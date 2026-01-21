@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer",
+    "generated_at": "2026-01-21T02:18:40.205367",
+    "total_evaluated": 10,
+    "solid_count": 0,
+    "mid_count": 2,
+    "hard_pass_count": 8
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Mani T",
+      "linkedin_url": "https://www.linkedin.com/in/mani-t9848",
+      "current_role": "Unknown at Fannie Mae",
+      "location": "Charlotte, North Carolina, United States",
+      "classification": "MID",
+      "final_score": 64.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 55,
+          "weighted": 16.5
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Mani T has a strong background in full-stack development with experience in Java and Angular. However, there is a significant gap in specific frontend technologies and domain experience required for this role, such as React, WebSocket, and real-time data visualization in the crypto/finance sector.",
+      "strengths": [
+        "Strong backend development skills",
+        "Experience with microservices and CI/CD",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of specific frontend skills required for the role",
+        "Limited experience in real-time data visualization",
+        "No verifiable contributions to open-source projects"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Abhishek Gokula",
+      "linkedin_url": "https://www.linkedin.com/in/abhishek-gokula-283a33a4",
+      "current_role": "Unknown at Circle K",
+      "location": "Frisco, Texas, United States",
+      "classification": "MID",
+      "final_score": 57.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 45,
+          "weighted": 13.5
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Abhishek Gokula has a strong background in full-stack development and cloud technologies but lacks specific experience in real-time dashboards and financial data visualization required for the role. His skills in React and JavaScript are relevant, but the absence of experience with WebSockets and DeFi protocols is a concern.",
+      "strengths": [
+        "Strong full-stack development experience",
+        "Proficient in cloud technologies",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lacks specific experience with real-time dashboards",
+        "No evidence of experience with WebSockets",
+        "Limited domain experience in crypto/finance"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "\u2729 Juan Martinez Herrero",
+      "linkedin_url": "https://www.linkedin.com/in/juan-martinez-herrero",
+      "current_role": "Unknown at Bluetab, an IBM Company",
+      "location": "Bilbao, Basque Country, Spain",
+      "classification": "HARD_PASS",
+      "final_score": 44.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 52,
+          "weighted": 13.0
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Juan Martinez Herrero has a strong background in cloud and big data engineering but lacks the specific frontend engineering skills and experience required for this role. His experience does not align with the real-time dashboard and trading/DeFi domain expertise needed.",
+      "strengths": [
+        "Experience with large, reputable companies",
+        "Strong background in cloud and big data technologies"
+      ],
+      "concerns": [
+        "Lack of frontend engineering skills",
+        "No evidence of relevant domain experience in trading or DeFi"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Gabriel Ram\u00edrez Bernardes",
+      "linkedin_url": "https://www.linkedin.com/in/gabriel-ram\u00edrez-bernardes-3854b3212",
+      "current_role": "Unknown at Linx",
+      "location": "Maric\u00e1, Rio de Janeiro, Brazil",
+      "classification": "HARD_PASS",
+      "final_score": 42.4,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 41,
+          "weighted": 10.2
+        },
+        "Code & Contribution Quality": {
+          "score": 41,
+          "weighted": 6.1
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Gabriel Ram\u00edrez Bernardes has a solid foundation in software development with experience in JavaScript and TypeScript. However, there is limited evidence of experience with real-time dashboards or high-performance data visualization, which are critical for this role.",
+      "strengths": [
+        "Solid educational background",
+        "Experience with TypeScript",
+        "Active GitHub presence"
+      ],
+      "concerns": [
+        "Lack of specific metrics in experience",
+        "Limited domain experience in crypto/finance",
+        "Short tenures at previous roles"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Bilal Asif",
+      "linkedin_url": "https://www.linkedin.com/in/m-bilalasif",
+      "current_role": "Unknown at ConnectGenie AI",
+      "location": "San Jose, California, United States",
+      "classification": "HARD_PASS",
+      "final_score": 34.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 25,
+          "weighted": 6.2
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Bilal Asif has a broad background in software development and entrepreneurship but lacks specific experience in the technologies and domain required for the Frontend Engineer role. His experience does not align closely with the real-time data visualization and financial domain expertise needed.",
+      "strengths": [
+        "Broad software development experience",
+        "Entrepreneurial mindset",
+        "Stable career tenure"
+      ],
+      "concerns": [
+        "Lack of specific technical metrics and achievements",
+        "No verifiable experience in required technologies",
+        "Limited domain experience in finance or trading"
+      ]
+    }
+  ]
+}

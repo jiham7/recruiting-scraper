@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "job_title": "THE OPPORTUNITY",
+    "generated_at": "2026-01-21T01:51:52.348795",
+    "total_evaluated": 7,
+    "solid_count": 0,
+    "mid_count": 4,
+    "hard_pass_count": 3
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Test Candidate 1",
+      "linkedin_url": "https://linkedin.com/in/candidate-0",
+      "current_role": "Senior Frontend Engineer at Coinbase",
+      "location": "San Francisco, CA",
+      "classification": "MID",
+      "final_score": 59.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 90,
+          "weighted": 4.5
+        }
+      },
+      "logic_gates": {
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": "Title appropriate for experience level"
+        }
+      },
+      "summary": "Test Candidate 1 scored 59.5/100 based on rule-based evaluation.",
+      "strengths": [],
+      "concerns": []
+    },
+    {
+      "rank": 2,
+      "name": "Test Candidate 4",
+      "linkedin_url": "https://linkedin.com/in/candidate-3",
+      "current_role": "Senior Software Engineer at Meta",
+      "location": "San Francisco, CA",
+      "classification": "MID",
+      "final_score": 59.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 90,
+          "weighted": 4.5
+        }
+      },
+      "logic_gates": {
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": "Title appropriate for experience level"
+        }
+      },
+      "summary": "Test Candidate 4 scored 59.5/100 based on rule-based evaluation.",
+      "strengths": [],
+      "concerns": []
+    },
+    {
+      "rank": 3,
+      "name": "Test Candidate 3",
+      "linkedin_url": "https://linkedin.com/in/candidate-2",
+      "current_role": "Software Engineer III at Google",
+      "location": "San Francisco, CA",
+      "classification": "MID",
+      "final_score": 54.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 90,
+          "weighted": 4.5
+        }
+      },
+      "logic_gates": {
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": "Title appropriate for experience level"
+        }
+      },
+      "summary": "Test Candidate 3 scored 54.5/100 based on rule-based evaluation.",
+      "strengths": [],
+      "concerns": []
+    },
+    {
+      "rank": 4,
+      "name": "Test Candidate 5",
+      "linkedin_url": "https://linkedin.com/in/candidate-4",
+      "current_role": "Frontend Engineer at Alchemy",
+      "location": "San Francisco, CA",
+      "classification": "MID",
+      "final_score": 50.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 75,
+          "weighted": 18.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 90,
+          "weighted": 4.5
+        }
+      },
+      "logic_gates": {
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": "Title appropriate for experience level"
+        }
+      },
+      "summary": "Test Candidate 5 scored 50.8/100 based on rule-based evaluation.",
+      "strengths": [],
+      "concerns": []
+    },
+    {
+      "rank": 5,
+      "name": "Test Candidate 6",
+      "linkedin_url": "https://linkedin.com/in/candidate-5",
+      "current_role": "Senior Developer at Jump Crypto",
+      "location": "San Francisco, CA",
+      "classification": "HARD_PASS",
+      "final_score": 47.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 40,
+          "weighted": 10.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 90,
+          "weighted": 4.5
+        }
+      },
+      "logic_gates": {
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": "Title appropriate for experience level"
+        }
+      },
+      "summary": "Test Candidate 6 scored 47.0/100 based on rule-based evaluation.",
+      "strengths": [],
+      "concerns": []
+    },
+    {
+      "rank": 6,
+      "name": "Test Candidate 2",
+      "linkedin_url": "https://linkedin.com/in/candidate-1",
+      "current_role": "Staff Engineer at Stripe",
+      "location": "San Francisco, CA",
+      "classification": "HARD_PASS",
+      "final_score": 0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 90,
+          "weighted": 4.5
+        }
+      },
+      "logic_gates": {
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "AUTO_FAIL",
+          "reason": "Senior title with only 4 years experience"
+        }
+      },
+      "summary": "Test Candidate 2 scored 0.0/100 based on rule-based evaluation.",
+      "strengths": [],
+      "concerns": []
+    },
+    {
+      "rank": 7,
+      "name": "Test Candidate 7",
+      "linkedin_url": "https://linkedin.com/in/candidate-6",
+      "current_role": "CTO at Unknown Startup",
+      "location": "San Francisco, CA",
+      "classification": "HARD_PASS",
+      "final_score": 0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 40,
+          "weighted": 10.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 90,
+          "weighted": 4.5
+        }
+      },
+      "logic_gates": {
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "AUTO_FAIL",
+          "reason": "Senior title with only 4 years experience"
+        }
+      },
+      "summary": "Test Candidate 7 scored 0.0/100 based on rule-based evaluation.",
+      "strengths": [],
+      "concerns": []
+    }
+  ]
+}

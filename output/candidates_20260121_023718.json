@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer",
+    "generated_at": "2026-01-21T02:37:18.687909",
+    "total_evaluated": 1,
+    "solid_count": 0,
+    "mid_count": 1,
+    "hard_pass_count": 0
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Mani T",
+      "linkedin_url": "https://www.linkedin.com/in/mani-t9848",
+      "headline": "Senior Java Full Stack Developer | AI \u2022 langchain \u2022 Spring Boot \u2022 Angular/React \u2022 AWS & Terraform \u2022 Microservices . SQL | GC Holder | Open to C2C, 1099, W2, Full Time positions",
+      "current_role": "Unknown at Fannie Mae",
+      "location": "Charlotte, North Carolina, United States",
+      "is_open_to_work": true,
+      "classification": "MID",
+      "final_score": 64.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 55,
+          "weighted": 16.5
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong backend and full-stack development background but lacks specific experience with the frontend technologies and domain expertise required for this role. They have worked in reputable companies, which suggests a solid engineering foundation.",
+      "strengths": [
+        "Strong backend development skills",
+        "Experience with microservices and cloud technologies",
+        "Stable career progression"
+      ],
+      "concerns": [
+        "Lack of specific frontend skills such as React and TypeScript",
+        "No direct experience with real-time dashboards or DeFi protocols",
+        "Limited evidence of code quality through public contributions"
+      ]
+    }
+  ]
+}

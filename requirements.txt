@@ -1,0 +1,11 @@
+# Recruiting Scraper Dependencies
+
+# Apify client for LinkedIn scraping
+apify-client>=1.6.0
+
+# AI providers (at least one required for AI-powered evaluation)
+openai>=1.0.0
+anthropic>=0.18.0
+
+# Environment variable loading
+python-dotenv>=1.0.0

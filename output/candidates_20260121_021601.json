@@ -1,0 +1,769 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer",
+    "generated_at": "2026-01-21T02:16:01.809000",
+    "total_evaluated": 20,
+    "solid_count": 0,
+    "mid_count": 4,
+    "hard_pass_count": 16
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/mani-t9848",
+      "current_role": "Unknown at Fannie Mae",
+      "location": {
+        "linkedinText": "Charlotte, North Carolina, United States",
+        "countryCode": "US",
+        "parsed": {
+          "text": "Charlotte, NC, United States",
+          "countryCode": "US",
+          "regionCode": null,
+          "country": "United States",
+          "countryFull": "United States of America",
+          "state": "North Carolina",
+          "city": "Charlotte"
+        }
+      },
+      "classification": "MID",
+      "final_score": 68.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 74,
+          "weighted": 18.5
+        },
+        "Code & Contribution Quality": {
+          "score": 41,
+          "weighted": 6.1
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in full-stack development with experience in Java, Spring Boot, and Angular. However, they lack specific experience with React, WebSocket, and other technologies critical for the Frontend Engineer role focused on real-time data processing and financial data visualization.",
+      "strengths": [
+        "Strong full-stack development experience",
+        "Experience with microservices and cloud technologies",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lacks specific experience with React and WebSocket",
+        "Limited domain experience in crypto/finance",
+        "No verifiable open-source contributions"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/charliehahn",
+      "current_role": "Unknown at Constellation Brands",
+      "location": {
+        "linkedinText": "New York City Metropolitan Area",
+        "countryCode": "US",
+        "parsed": {
+          "text": "New York City, NY, United States",
+          "countryCode": "US",
+          "regionCode": null,
+          "country": "United States",
+          "countryFull": "United States of America",
+          "state": "New York",
+          "city": "New York City"
+        }
+      },
+      "classification": "MID",
+      "final_score": 57.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in data strategy and analytics but lacks direct experience in frontend engineering and the specific technologies required for this role. Their experience does not align well with the real-time dashboard and high-performance requirements of the position.",
+      "strengths": [
+        "Strong data strategy and analytics background",
+        "Experience with data modeling and architecture",
+        "Proven impact in business strategy through data"
+      ],
+      "concerns": [
+        "Lack of frontend engineering experience",
+        "No evidence of skills in required technologies like React or WebSocket",
+        "No verifiable code contributions or GitHub presence"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/charliestack",
+      "current_role": "Unknown at Integra",
+      "location": {
+        "linkedinText": "Houston, Texas, United States",
+        "countryCode": "US",
+        "parsed": {
+          "text": "Houston, TX, United States",
+          "countryCode": "US",
+          "regionCode": null,
+          "country": "United States",
+          "countryFull": "United States of America",
+          "state": "Texas",
+          "city": "Houston"
+        }
+      },
+      "classification": "MID",
+      "final_score": 54.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 40,
+          "weighted": 12.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in engineering and leadership within the energy and manufacturing sectors but lacks the specific frontend development skills and experience required for the Frontend Engineer role. Their experience does not align with the real-time data processing and visualization needs of the position.",
+      "strengths": [
+        "Strong leadership experience",
+        "Proven track record in engineering management",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of frontend development skills",
+        "No experience with required technologies like React or WebSocket",
+        "No evidence of coding or software development contributions"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/andrei-popa-28a68b61",
+      "current_role": "Unknown at Remote Work",
+      "location": {
+        "linkedinText": "Bucharest, Romania",
+        "countryCode": "RO",
+        "parsed": {
+          "text": "Bucharest, Romania",
+          "countryCode": "RO",
+          "regionCode": null,
+          "country": "Romania",
+          "countryFull": "Romania",
+          "state": "Bucharest",
+          "city": "Bucharest"
+        }
+      },
+      "classification": "MID",
+      "final_score": 53.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in DevOps and cloud infrastructure but lacks the specific frontend engineering skills and experience required for this role. Their expertise does not align with the real-time data processing and visualization tasks needed.",
+      "strengths": [
+        "Strong DevOps expertise",
+        "Experience with cloud infrastructure",
+        "Proven track record in automation"
+      ],
+      "concerns": [
+        "Lack of frontend engineering skills",
+        "No experience with React or TypeScript",
+        "No relevant domain experience in crypto or finance"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/jayspreitzer",
+      "current_role": "Unknown at Wells Fargo",
+      "location": {
+        "linkedinText": "United States",
+        "countryCode": "US",
+        "parsed": {
+          "text": "United States",
+          "countryCode": "US",
+          "regionCode": null,
+          "country": "United States",
+          "countryFull": "United States of America"
+        }
+      },
+      "classification": "HARD_PASS",
+      "final_score": 48.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in cybersecurity with extensive experience at a reputable financial institution. However, they lack the specific technical skills and experience required for the Frontend Engineer role focused on real-time data processing and visualization.",
+      "strengths": [
+        "Strong career progression",
+        "Deep specialization in cybersecurity",
+        "Experience at a reputable financial institution"
+      ],
+      "concerns": [
+        "Lack of relevant frontend engineering skills",
+        "No evidence of experience with real-time data processing",
+        "No verifiable code contributions"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/michael-papetti-81094762",
+      "current_role": "Unknown at Omen",
+      "location": {
+        "linkedinText": "Highlands, New Jersey, United States",
+        "countryCode": "US",
+        "parsed": {
+          "text": "Highlands, NJ, United States",
+          "countryCode": "US",
+          "regionCode": null,
+          "country": "United States",
+          "countryFull": "United States of America",
+          "state": "New Jersey",
+          "city": "Highlands"
+        }
+      },
+      "classification": "HARD_PASS",
+      "final_score": 47.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in reputable companies but lacks specific experience and skills required for the Frontend Engineer role. Their profile does not demonstrate expertise in React, WebSocket, or real-time data visualization.",
+      "strengths": [
+        "Experience in reputable companies",
+        "Solid analytical foundation"
+      ],
+      "concerns": [
+        "Lack of specific frontend skills",
+        "No verifiable technical contributions",
+        "Limited domain experience in crypto/finance"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/jimmy-tran-a7b4067",
+      "current_role": "Unknown at CEVA Logistic",
+      "location": {
+        "linkedinText": "Houston, Texas, United States",
+        "countryCode": "US",
+        "parsed": {
+          "text": "Houston, TX, United States",
+          "countryCode": "US",
+          "regionCode": null,
+          "country": "United States",
+          "countryFull": "United States of America",
+          "state": "Texas",
+          "city": "Houston"
+        }
+      },
+      "classification": "HARD_PASS",
+      "final_score": 45.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate's background is heavily focused on security and cloud architecture, with little to no experience in frontend engineering or the specific technologies required for this role. They are not a fit for the frontend engineer position.",
+      "strengths": [
+        "Strong background in security and cloud architecture",
+        "Stable career tenure",
+        "Solid educational foundation"
+      ],
+      "concerns": [
+        "Lack of relevant frontend engineering experience",
+        "No evidence of skills in required technologies",
+        "No demonstrated experience in real-time data processing or visualization"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/juan-martinez-herrero",
+      "current_role": "Unknown at Bluetab, an IBM Company",
+      "location": {
+        "linkedinText": "Bilbao, Basque Country, Spain",
+        "countryCode": "ES",
+        "parsed": {
+          "text": "Bilbao, Spain",
+          "countryCode": "ES",
+          "regionCode": null,
+          "country": "Spain",
+          "countryFull": "Spain",
+          "state": "Basque Country",
+          "city": "Bilbao"
+        }
+      },
+      "classification": "HARD_PASS",
+      "final_score": 45.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 30,
+          "weighted": 1.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate does not fit well for the Frontend Engineer role due to a lack of relevant skills and experience in frontend technologies and real-time data processing. Their background is more aligned with DevOps and cloud infrastructure.",
+      "strengths": [
+        "Experience with cloud infrastructure",
+        "Worked at a reputable company",
+        "Stable career tenure"
+      ],
+      "concerns": [
+        "Lack of frontend engineering skills",
+        "No evidence of relevant project work",
+        "Unclear educational background in relation to the role"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/john-thompson-cissp-1bb5a1a",
+      "current_role": "Unknown at Leidos",
+      "location": {
+        "linkedinText": "San Antonio, Texas, United States",
+        "countryCode": "US",
+        "parsed": {
+          "text": "San Antonio, TX, United States",
+          "countryCode": "US",
+          "regionCode": null,
+          "country": "United States",
+          "countryFull": "United States of America",
+          "state": "Texas",
+          "city": "San Antonio"
+        }
+      },
+      "classification": "HARD_PASS",
+      "final_score": 41.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in network engineering with reputable employers but lacks specific experience and skills in frontend development and real-time data processing required for this role.",
+      "strengths": [
+        "Stable tenure at reputable companies",
+        "Experience in network engineering",
+        "Strong foundational education"
+      ],
+      "concerns": [
+        "Lack of frontend development experience",
+        "No evidence of relevant technical skills",
+        "No verifiable code contributions"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Unknown",
+      "linkedin_url": "https://www.linkedin.com/in/makua-mbaegbu-ba2a8bb4",
+      "current_role": "Unknown at Bechtel Corporation",
+      "location": {
+        "linkedinText": "Houston, Texas, United States",
+        "countryCode": "US",
+        "parsed": {
+          "text": "Houston, TX, United States",
+          "countryCode": "US",
+          "regionCode": null,
+          "country": "United States",
+          "countryFull": "United States of America",
+          "state": "Texas",
+          "city": "Houston"
+        }
+      },
+      "classification": "HARD_PASS",
+      "final_score": 36.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 30,
+          "weighted": 7.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate does not fit the role of Frontend Engineer as they lack the necessary technical skills and experience in real-time data processing and frontend technologies. Their background is primarily in environmental engineering and regulatory compliance.",
+      "strengths": [
+        "Strong educational background",
+        "Experience in project management",
+        "Reputable employer"
+      ],
+      "concerns": [
+        "Lack of relevant technical skills",
+        "No experience in real-time data processing",
+        "No evidence of coding or software development expertise"
+      ]
+    }
+  ]
+}
