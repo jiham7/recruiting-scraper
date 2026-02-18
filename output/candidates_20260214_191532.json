@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "job_title": "Backend Engineer",
+    "generated_at": "2026-02-14T19:15:32.529243",
+    "total_evaluated": 4,
+    "solid_count": 0,
+    "mid_count": 2,
+    "hard_pass_count": 2
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Chloe Hunter",
+      "linkedin_url": "https://www.linkedin.com/in/clhunter",
+      "headline": "Senior Software Engineer at Clever, Inc.",
+      "current_role": "Unknown at Clever Inc.",
+      "location": "United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 62.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 55,
+          "weighted": 16.5
+        },
+        "Employer Entity Verification": {
+          "score": 80,
+          "weighted": 20.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 61,
+          "weighted": 15.2
+        },
+        "Code & Contribution Quality": {
+          "score": 45,
+          "weighted": 6.8
+        },
+        "Educational Foundation": {
+          "score": 75,
+          "weighted": 3.8
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Chloe is a strong fit for a backend engineer role requiring Golang and TypeScript experience and cloud-hosted microservice work: she has hands-on backend and API experience, AWS service usage, and cross-functional collaboration. The main gaps are limited public code/OSS evidence and few explicit examples of AI/privacy/biometrics or measurable infrastructure performance improvements.",
+      "strengths": [
+        "Practical Golang + TypeScript experience and full-stack understanding enabling backend\u2194frontend integration.",
+        "Proven experience with cloud-native microservices and AWS services (DynamoDB, Lambda, Kinesis) and designing production features from prototype to live.",
+        "Leadership and mentoring experience plus clear cross-functional communication and documentation skills."
+      ],
+      "concerns": [
+        "Resume lacks public, verifiable code artifacts (open-source contributions or linked GitHub) to directly assess code quality and style.",
+        "Limited explicit, measurable evidence of large-scale performance engineering, infrastructure improvements, or experience with AI/privacy/biometrics which are preferred differentiators for this role."
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Garret Lin",
+      "linkedin_url": "https://www.linkedin.com/in/garret-lin",
+      "headline": "Software Engineer",
+      "current_role": "Unknown at Square",
+      "location": "Davis, California, United States",
+      "years_of_experience": null,
+      "is_open_to_work": true,
+      "classification": "MID",
+      "final_score": 59.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 32,
+          "weighted": 9.6
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 55,
+          "weighted": 8.2
+        },
+        "Educational Foundation": {
+          "score": 82,
+          "weighted": 4.1
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Garret is a solid backend engineer with strong Golang experience and proven work in fintech and crypto backend systems; he fits this role well for API, database, and cloud-backed microservice work. The main gaps are lack of publicly verifiable code/OSS and few quantifiable performance metrics in the resume.",
+      "strengths": [
+        "Strong Golang and backend microservice experience across reputable companies (Visa, Square, Anchorage).",
+        "Relevant domain experience in payments and crypto, plus hands-on cloud service and E2E testing/tooling work.",
+        "Experience designing and leading backend features and integrations, with demonstrated collaboration and system-design ownership."
+      ],
+      "concerns": [
+        "Resume lacks measurable technical metrics (latency, throughput, user impact, deployment scale) to validate impact quantitatively.",
+        "No public GitHub/OSS contributions or linked code samples to directly evaluate code quality and style."
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Adam Sanghera",
+      "linkedin_url": "https://www.linkedin.com/in/adamsanghera",
+      "headline": "Software @ Graphite @ Cursor",
+      "current_role": "Unknown at Graphite",
+      "location": "Brooklyn, New York, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 45.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 25,
+          "weighted": 7.5
+        },
+        "Employer Entity Verification": {
+          "score": 75,
+          "weighted": 18.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 41,
+          "weighted": 10.2
+        },
+        "Code & Contribution Quality": {
+          "score": 35,
+          "weighted": 5.2
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Adam appears to be a backend-focused engineer with a strong CS education and hands-on product experience (video/chat, pharmacy/shop fulfillment) and familiarity with backend tech (gRPC, PostgreSQL, AWS, Docker and mentions of Go/Python). However, evidence for Golang and TypeScript mastery, measurable impact, and public code contributions is limited\u2014suitable for a mid-level backend role pending technical screen to verify language depth and system-design experience!!!",
+      "strengths": [
+        "Solid formal education (B.S. & M.S. in CS from NYU).",
+        "Practical backend/product experience (built video/chat platform and pharmacy backend) and familiarity with gRPC, PostgreSQL, AWS, Docker.",
+        "Comfortable across multiple stacks (Python/Node.js, mentions of Go) and systems-thinking ('sustainable systems design')."
+      ],
+      "concerns": [
+        "Lack of verifiable, specific technical metrics (latency, scale, user counts, performance improvements).",
+        "No explicit proof of Golang and TypeScript proficiency or public code/OSS contributions\u2014needs a live technical assessment and code review."
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Wyn Manselle",
+      "linkedin_url": "https://www.linkedin.com/in/wynadamanselle",
+      "headline": "Staff Software Engineer at Apex Fintech Solutions",
+      "current_role": "Unknown at Apex Fintech Solutions",
+      "location": "Eugene, Oregon, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 80,
+          "weighted": 20.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 35,
+          "weighted": 5.2
+        },
+        "Educational Foundation": {
+          "score": 75,
+          "weighted": 3.8
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "AUTO_FAIL",
+          "reason": "Candidate holds a 'Staff' title while publicly listed work history begins in mid-2020 (\u22485.5 years total experience), which is under the 6-year threshold specified for Staff/Principal titles in the gate rules."
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Wyn is a solid backend-focused engineer with strong fintech and crypto testing/performance experience, Go and TypeScript exposure, and a graduate CS degree. They are a good fit for backend roles emphasizing microservices, performance, and cross-functional integration, though verification of hands-on API/DB design and public code is limited.",
+      "strengths": [
+        "Practical experience building load/performance testing frameworks for microservices (gRPC) and backend tooling",
+        "Hands-on with Go and TypeScript across backend and testing stacks; familiar with cross-team integration",
+        "Strong domain experience in fintech/DeFi and recent work on an internal AI platform (product-to-production ownership)"
+      ],
+      "concerns": [
+        "Resume lacks measurable technical metrics (latency/throughput improvements, user/traffic counts, before/after impact)",
+        "No public code or OSS evidence to evaluate code quality and system design; plus staff title may be premature per gate rules given documented years of experience"
+      ]
+    }
+  ]
+}

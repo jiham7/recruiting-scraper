@@ -49,6 +49,7 @@ class JobRequirements:
     years_experience_max: Optional[int] = None
     seniority_levels: list[str] = field(default_factory=list)
     locations: list[str] = field(default_factory=list)
+    location_type: Optional[str] = None  # "on-site", "remote", or "hybrid"
     industries: list[str] = field(default_factory=list)
     companies_preferred: list[str] = field(default_factory=list)
     education_requirements: list[str] = field(default_factory=list)

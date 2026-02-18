@@ -104,6 +104,32 @@ class OutputFormatter:
     """Formats ranking results for various output formats."""
 
     @staticmethod
+    def _calculate_years_of_experience(candidate) -> Optional[float]:
+        """
+        Calculate total years of work experience from candidate's experience list.
+
+        Sums up duration_months from all work experiences. This is the most reliable
+        method as LinkedIn provides pre-calculated durations.
+
+        Args:
+            candidate: CandidateProfile object.
+
+        Returns:
+            Total years as a float (e.g., 5.3), or None if not calculable.
+        """
+        if not candidate.experiences:
+            return None
+
+        total_months = 0
+        for exp in candidate.experiences:
+            if exp.duration_months and exp.duration_months > 0:
+                total_months += exp.duration_months
+
+        if total_months > 0:
+            return round(total_months / 12, 1)
+        return None
+
+    @staticmethod
     def to_json(results: RankingResults, top_n: Optional[int] = None) -> str:
         """
         Format results as JSON.
@@ -141,6 +167,25 @@ class OutputFormatter:
         eval = ranked.evaluation
         candidate = eval.candidate
 
+        # Build past companies list for auditability
+        past_companies = []
+        if candidate.experiences:
+            for exp in candidate.experiences:
+                company = exp.company or "Unknown"
+                title = exp.title or "Unknown"
+                past_companies.append(f"{title} @ {company}")
+
+        # Get graduation year
+        grad_year = None
+        if candidate.education:
+            for edu in candidate.education:
+                if edu.end_year:
+                    if grad_year is None or edu.end_year < grad_year:
+                        grad_year = edu.end_year
+
+        # Get matched company (set by strict company filter)
+        matched_company = getattr(candidate, '_matched_company', None)
+
         return {
             "rank": ranked.rank,
             "name": candidate.full_name,
@@ -148,6 +193,10 @@ class OutputFormatter:
             "headline": candidate.headline,
             "current_role": f"{candidate.current_title} at {candidate.current_company}",
             "location": candidate.location,
+            "years_of_experience": OutputFormatter._calculate_years_of_experience(candidate),
+            "grad_year": grad_year,
+            "matched_company_filter": matched_company,
+            "experience_history": past_companies,
             "is_open_to_work": candidate.is_open_to_work,
             "classification": ranked.classification,
             "final_score": round(eval.final_score, 1),
@@ -199,6 +248,10 @@ class OutputFormatter:
             "Headline",
             "Current Role",
             "Location",
+            "Years of Experience",
+            "Grad Year",
+            "Matched Company Filter",
+            "Experience History",
             "Open to Work",
             "Classification",
             "Final Score",
@@ -220,6 +273,25 @@ class OutputFormatter:
             # Get dimension scores
             dim_scores = {ds.dimension_name: ds.raw_score for ds in eval.dimension_scores}
 
+            # Calculate years of experience
+            years_exp = OutputFormatter._calculate_years_of_experience(c)
+
+            # Build experience history
+            exp_history = []
+            if c.experiences:
+                for exp in c.experiences:
+                    exp_history.append(f"{exp.title or 'Unknown'} @ {exp.company or 'Unknown'}")
+
+            # Get grad year
+            grad_year = None
+            if c.education:
+                for edu in c.education:
+                    if edu.end_year:
+                        if grad_year is None or edu.end_year < grad_year:
+                            grad_year = edu.end_year
+
+            matched_company = getattr(c, '_matched_company', None)
+
             writer.writerow([
                 rc.rank,
                 c.full_name,
@@ -227,6 +299,10 @@ class OutputFormatter:
                 c.headline or "",
                 f"{c.current_title} at {c.current_company}",
                 c.location or "",
+                years_exp if years_exp is not None else "",
+                grad_year or "",
+                matched_company or "",
+                "; ".join(exp_history),
                 "Yes" if c.is_open_to_work else "No",
                 rc.classification,
                 round(eval.final_score, 1),
@@ -280,6 +356,7 @@ class OutputFormatter:
         for rc in candidates:
             eval = rc.evaluation
             c = eval.candidate
+            years_exp = OutputFormatter._calculate_years_of_experience(c)
 
             lines.extend([
                 f"### #{rc.rank}: {c.full_name}",
@@ -289,6 +366,8 @@ class OutputFormatter:
                 f"**Current Role:** {c.current_title} at {c.current_company}",
                 f"",
                 f"**Location:** {c.location or 'Not specified'}",
+                f"",
+                f"**Years of Experience:** {years_exp if years_exp is not None else 'Not available'}",
                 f"",
                 f"**LinkedIn:** [{c.linkedin_url}]({c.linkedin_url})",
                 f"",

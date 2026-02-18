@@ -4,7 +4,7 @@ Candidate Discovery CLI.
 
 Usage:
     python main.py --job example_job.md --max-candidates 50
-    python main.py --job example_job.md --include-not-open  # Include candidates not marked "Open to Work"
+    python main.py --job example_job.md --open-to-work-only  # Only include candidates marked "Open to Work"
     python main.py --job example_job.md --mock  # Test mode without API calls
 """
 
@@ -40,9 +40,9 @@ def main():
         help="Maximum number of candidates to scrape (default: 50)"
     )
     parser.add_argument(
-        "--include-not-open",
+        "--open-to-work-only",
         action="store_true",
-        help="Include candidates NOT marked as 'Open to Work' (default: only open to work)"
+        help="Only include candidates marked as 'Open to Work' (default: include all candidates)"
     )
     parser.add_argument(
         "--output-dir", "-o",
@@ -65,6 +65,51 @@ def main():
         "--quiet", "-q",
         action="store_true",
         help="Suppress progress output"
+    )
+    parser.add_argument(
+        "--location", "-l",
+        choices=["auto", "usa", "usa_tech_hubs", "usa_major_cities", "sf_nyc_chicago", "remote_friendly", "global"],
+        default="auto",
+        help="Location filter preset (default: auto - uses job description). Options: auto, usa, usa_tech_hubs, usa_major_cities, sf_nyc_chicago, remote_friendly, global"
+    )
+    parser.add_argument(
+        "--top-schools-only",
+        action="store_true",
+        help="Only include candidates from top 50 US universities"
+    )
+    parser.add_argument(
+        "--top-cs-schools",
+        action="store_true",
+        help="Apply LinkedIn search filter for top CS programs (21 schools including MIT, Stanford, CMU, etc.)"
+    )
+    parser.add_argument(
+        "--allow-pipe-headlines",
+        action="store_true",
+        help="Include candidates with '|' in their headline (excluded by default as keyword stuffing indicator)"
+    )
+    parser.add_argument(
+        "--experience", "-e",
+        choices=["any", "0-2", "3-5", "6-10", "10+", "3-10"],
+        default="any",
+        help="Years of experience filter (default: any). Options: any, 0-2, 3-5, 6-10, 10+, 3-10"
+    )
+    parser.add_argument(
+        "--company-filter",
+        choices=["auto", "crypto", "fintech", "trading", "big_tech", "all"],
+        default="auto",
+        help="Company filter type (default: auto - uses job description). Options: auto, crypto, fintech, trading, big_tech, all"
+    )
+    parser.add_argument(
+        "--min-grad-year",
+        type=int,
+        default=None,
+        help="Minimum college graduation year (e.g., 2015). Excludes candidates who graduated before this year."
+    )
+    parser.add_argument(
+        "--max-grad-year",
+        type=int,
+        default=None,
+        help="Maximum college graduation year (e.g., 2022). Excludes candidates who graduated after this year."
     )
 
     args = parser.parse_args()
@@ -121,7 +166,15 @@ def main():
     job_description = job_path.read_text()
 
     # Determine open to work filter
-    open_to_work_only = not args.include_not_open
+    open_to_work_only = args.open_to_work_only
+
+    # Pipe headlines: excluded by default, --allow-pipe-headlines to include
+    no_pipe_headlines = not args.allow_pipe_headlines
+
+    # Graduation year filter
+    grad_year_str = ""
+    if args.min_grad_year or args.max_grad_year:
+        grad_year_str = f"{args.min_grad_year or '...'}-{args.max_grad_year or '...'}"
 
     if not args.quiet:
         print(f"\n{'='*60}")
@@ -129,7 +182,15 @@ def main():
         print(f"{'='*60}")
         print(f"Job file: {args.job}")
         print(f"Max candidates to scrape: {args.max_candidates}")
-        print(f"Open to Work filter: {'Yes (only open to work)' if open_to_work_only else 'No (all candidates)'}")
+        print(f"Location filter: {args.location}")
+        print(f"Experience filter: {args.experience}")
+        print(f"Company filter: {args.company_filter}")
+        print(f"Top schools only: {args.top_schools_only}")
+        print(f"Top CS schools (search filter): {args.top_cs_schools}")
+        print(f"No pipe headlines: {no_pipe_headlines}")
+        if grad_year_str:
+            print(f"Graduation year range: {grad_year_str}")
+        print(f"Open to Work filter: {'Yes (only open to work)' if open_to_work_only else 'No (include all candidates)'}")
         print(f"Output formats: {', '.join(args.format)}")
         print(f"Mode: {'Mock (testing)' if args.mock else 'Live'}")
         print(f"{'='*60}\n")
@@ -140,6 +201,14 @@ def main():
             job_description=job_description,
             max_candidates=args.max_candidates,
             open_to_work_only=open_to_work_only,
+            location_preset=args.location,
+            experience_filter=args.experience,
+            company_filter=args.company_filter,
+            top_schools_only=args.top_schools_only,
+            top_cs_schools=args.top_cs_schools,
+            no_pipe_headlines=no_pipe_headlines,
+            min_grad_year=args.min_grad_year,
+            max_grad_year=args.max_grad_year,
             save_output=True,
             output_dir=args.output_dir,
             output_formats=args.format,

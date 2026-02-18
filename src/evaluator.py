@@ -99,6 +99,12 @@ Gate 2 (Title Mismatch): Principal/Staff/Architect with <6 years experience
 Gate 3 (Student Executive): Senior+ title while currently enrolled in school
 Gate 4 (Tutorial Clone): GitHub repos are mostly tutorials listed as work experience
 Gate 5 (Buzzword Stuffing): Claims Kubernetes/Kafka but context is static sites
+Gate 6 (Profile Overselling): Headline stuffed with buzzwords like "Name | React | Node.js | MongoDB | AWS | Docker"
+  - Strong candidates have simple titles like "Software Engineer at Google" or "Frontend Developer"
+  - Red flags: 3+ technologies/buzzwords in headline separated by | or commas
+  - Red flags: Excessive self-promotion terms ("Expert", "Guru", "Ninja", "Rockstar", "Passionate")
+  - Red flags: Overly verbose job descriptions with marketing-speak vs concrete accomplishments
+  - Good signals: Concise headlines, factual job descriptions with specific metrics, sparse but meaningful content
 
 ## ROLE FIT ANALYSIS
 
@@ -144,7 +150,8 @@ Return a JSON object with this exact structure:
         "title_mismatch": {{"triggered": false, "reason": ""}},
         "student_executive": {{"triggered": false, "reason": ""}},
         "tutorial_clone": {{"triggered": false, "reason": ""}},
-        "buzzword_stuffing": {{"triggered": false, "reason": ""}}
+        "buzzword_stuffing": {{"triggered": false, "reason": ""}},
+        "profile_overselling": {{"triggered": false, "reason": "", "severity": "low|medium|high"}}
     }},
     "role_fit": {{
         "skills_match_score": <0-100>,
@@ -178,7 +185,19 @@ class CandidateEvaluator:
         "student_executive": 25,
         "tutorial_clone": 30,
         "buzzword_stuffing": 15,
+        "profile_overselling": 20,  # Deduct for overselling/keyword stuffing
     }
+
+    # Severity-based deductions for profile_overselling
+    OVERSELLING_SEVERITY_DEDUCTIONS = {
+        "low": 10,
+        "medium": 20,
+        "high": 35,
+    }
+
+    # Experience range preference (3-12 years is ideal)
+    EXPERIENCE_PREFERENCE_BOOST = 8  # Bonus points for candidates in target range
+    EXPERIENCE_PREFERENCE_RANGE = (3, 12)  # Years
 
     def __init__(self, ai_client=None):
         """
@@ -189,6 +208,58 @@ class CandidateEvaluator:
                        If None, uses rule-based evaluation.
         """
         self.ai_client = ai_client
+
+    def _calculate_years_of_experience(self, candidate: CandidateProfile) -> Optional[float]:
+        """
+        Calculate total years of work experience from candidate's experience list.
+
+        Args:
+            candidate: CandidateProfile object.
+
+        Returns:
+            Total years as a float, or None if not calculable.
+        """
+        if not candidate.experiences:
+            return None
+
+        total_months = 0
+        for exp in candidate.experiences:
+            if exp.duration_months and exp.duration_months > 0:
+                total_months += exp.duration_months
+
+        if total_months > 0:
+            return total_months / 12
+        return None
+
+    def _calculate_experience_adjustment(self, candidate: CandidateProfile) -> tuple[float, str]:
+        """
+        Calculate score adjustment based on years of experience.
+
+        Candidates with 3-12 years of experience get a boost.
+        Others are not penalized, just don't get the boost.
+
+        Args:
+            candidate: CandidateProfile object.
+
+        Returns:
+            Tuple of (adjustment_points, explanation).
+        """
+        years = self._calculate_years_of_experience(candidate)
+        if years is None:
+            return (0, "Experience duration not available")
+
+        min_years, max_years = self.EXPERIENCE_PREFERENCE_RANGE
+
+        if min_years <= years <= max_years:
+            return (
+                self.EXPERIENCE_PREFERENCE_BOOST,
+                f"Candidate has {years:.1f} years experience (within target range {min_years}-{max_years} years)"
+            )
+        else:
+            return (
+                0,
+                f"Candidate has {years:.1f} years experience (outside target range {min_years}-{max_years} years, no boost)"
+            )
 
     def evaluate(
         self,
@@ -222,9 +293,9 @@ class CandidateEvaluator:
             # Try OpenAI format
             if hasattr(self.ai_client, 'chat'):
                 response = self.ai_client.chat.completions.create(
-                    model="gpt-4o",
+                    model="gpt-5-mini",
                     messages=[{"role": "user", "content": prompt}],
-                    temperature=0.1,
+                    # Note: gpt-5-mini only supports temperature=1
                 )
                 content = response.choices[0].message.content
             # Try Anthropic format
@@ -380,6 +451,7 @@ class CandidateEvaluator:
             "student_executive": "Gate 3: Student-Executive Exclusion",
             "tutorial_clone": "Gate 4: Tutorial Clone Detection",
             "buzzword_stuffing": "Gate 5: Skill-Context Mismatch",
+            "profile_overselling": "Gate 6: Profile Overselling",
         }
 
         total_deductions = 0
@@ -388,7 +460,12 @@ class CandidateEvaluator:
             triggered = gate_data.get("triggered", False)
 
             if triggered:
-                deduction = self.GATE_DEDUCTIONS[key]
+                # Special handling for profile_overselling severity
+                if key == "profile_overselling":
+                    severity = gate_data.get("severity", "medium")
+                    deduction = self.OVERSELLING_SEVERITY_DEDUCTIONS.get(severity, 20)
+                else:
+                    deduction = self.GATE_DEDUCTIONS[key]
                 total_deductions += deduction
                 result = (
                     LogicGateResult.AUTO_FAIL if deduction >= 100
@@ -396,20 +473,24 @@ class CandidateEvaluator:
                     else LogicGateResult.DEDUCT_POINTS
                 )
             else:
+                deduction = 0
                 result = LogicGateResult.PASS
 
             evaluation.logic_gates.append(LogicGateEvaluation(
                 gate_name=name,
                 result=result,
                 reason=gate_data.get("reason", ""),
-                points_deducted=self.GATE_DEDUCTIONS[key] if triggered else 0,
+                points_deducted=deduction if triggered else 0,
             ))
 
         evaluation.gate_deductions = total_deductions
         evaluation.passed_logic_gates = total_deductions < 100
 
-        # Calculate final score
-        evaluation.final_score = max(0, evaluation.raw_total_score - total_deductions)
+        # Apply experience range preference boost
+        exp_boost, exp_reason = self._calculate_experience_adjustment(candidate)
+
+        # Calculate final score with experience boost
+        evaluation.final_score = max(0, evaluation.raw_total_score - total_deductions + exp_boost)
 
         # Set classification
         evaluation.classification = evaluation.get_classification()
@@ -418,6 +499,13 @@ class CandidateEvaluator:
         evaluation.summary = data.get("summary", "")
         evaluation.strengths = data.get("strengths", [])
         evaluation.concerns = data.get("concerns", [])
+
+        # Add experience note to concerns or strengths
+        if exp_boost > 0:
+            evaluation.strengths.insert(0, exp_reason)
+        elif "not available" not in exp_reason:
+            # Only add to concerns if we have the data but they're outside range
+            evaluation.concerns.append(exp_reason)
 
         return evaluation
 
@@ -475,12 +563,21 @@ class CandidateEvaluator:
         evaluation.gate_deductions = sum(g.points_deducted for g in gates)
         evaluation.passed_logic_gates = evaluation.gate_deductions < 100
 
-        # Final score
-        evaluation.final_score = max(0, evaluation.raw_total_score - evaluation.gate_deductions)
+        # Apply experience range preference boost
+        exp_boost, exp_reason = self._calculate_experience_adjustment(candidate)
+
+        # Final score with experience boost
+        evaluation.final_score = max(0, evaluation.raw_total_score - evaluation.gate_deductions + exp_boost)
         evaluation.classification = evaluation.get_classification()
 
         # Generate summary
         evaluation.summary = f"{candidate.full_name} scored {evaluation.final_score:.1f}/100 based on rule-based evaluation."
+
+        # Add experience note to concerns or strengths
+        if exp_boost > 0:
+            evaluation.strengths = [exp_reason]
+        elif "not available" not in exp_reason:
+            evaluation.concerns = [exp_reason]
 
         return evaluation
 
@@ -621,7 +718,108 @@ class CandidateEvaluator:
                 reason="Title appropriate for experience level",
             ))
 
+        # Gate 6: Profile Overselling Detection
+        overselling_result = self._detect_profile_overselling(candidate)
+        gates.append(overselling_result)
+
         return gates
+
+    def _detect_profile_overselling(self, candidate: CandidateProfile) -> LogicGateEvaluation:
+        """
+        Detect profile overselling patterns that indicate a weaker candidate.
+
+        Red flags (from expert recruiter insight):
+        - Headline stuffed with technologies: "Name | React | Node.js | MongoDB | AWS"
+        - Excessive self-promotion terms: Expert, Guru, Ninja, Rockstar, Passionate
+        - Overly verbose descriptions with marketing-speak
+
+        Good signals:
+        - Simple titles: "Software Engineer at Google"
+        - Concise, factual job descriptions with specific metrics
+        - Sparse but meaningful content
+        """
+        red_flags = []
+        severity = "low"
+
+        headline = candidate.headline or ""
+        summary = candidate.summary or ""
+
+        # Pattern 1: Headline keyword stuffing (technologies separated by | or ,)
+        # e.g., "John | React | Node.js | MongoDB | AWS | Docker | Kubernetes"
+        pipe_count = headline.count("|")
+        if pipe_count >= 3:
+            red_flags.append(f"Headline contains {pipe_count} pipe-separated items (keyword stuffing)")
+            severity = "high" if pipe_count >= 5 else "medium"
+
+        # Pattern 2: Excessive tech keywords in headline (comma-separated list)
+        tech_keywords = [
+            "react", "node", "nodejs", "python", "java", "javascript", "typescript",
+            "aws", "azure", "gcp", "docker", "kubernetes", "k8s", "mongodb", "postgresql",
+            "redis", "kafka", "graphql", "rest", "api", "microservices", "devops",
+            "ci/cd", "agile", "scrum", "machine learning", "ml", "ai", "blockchain",
+            "web3", "solidity", "rust", "go", "golang", "c++", "scala", "ruby",
+        ]
+        headline_lower = headline.lower()
+        tech_in_headline = sum(1 for tech in tech_keywords if tech in headline_lower)
+        if tech_in_headline >= 4:
+            red_flags.append(f"Headline mentions {tech_in_headline} technologies (overselling skills)")
+            severity = "high" if tech_in_headline >= 6 else max(severity, "medium")
+
+        # Pattern 3: Self-promotion buzzwords
+        promotion_terms = [
+            "expert", "guru", "ninja", "rockstar", "wizard", "passionate",
+            "enthusiast", "evangelist", "thought leader", "visionary",
+            "world-class", "top-notch", "best-in-class", "cutting-edge",
+            "innovative", "dynamic", "results-driven", "self-starter",
+        ]
+        promo_in_headline = sum(1 for term in promotion_terms if term in headline_lower)
+        promo_in_summary = sum(1 for term in promotion_terms if term in summary.lower())
+        total_promo = promo_in_headline + promo_in_summary
+
+        if promo_in_headline >= 2:
+            red_flags.append(f"Headline contains self-promotion terms ({promo_in_headline} found)")
+            severity = max(severity, "medium")
+        if total_promo >= 4:
+            red_flags.append(f"Profile heavy on self-promotion ({total_promo} buzzwords)")
+            severity = "high"
+
+        # Pattern 4: Headline length (overly long = trying too hard)
+        if len(headline) > 150:
+            red_flags.append(f"Headline is {len(headline)} chars (overly verbose, trying to list everything)")
+            severity = max(severity, "medium")
+
+        # Pattern 5: Check job descriptions for marketing-speak vs specifics
+        marketing_phrases = [
+            "drove results", "leveraged", "synergy", "paradigm", "holistic",
+            "spearheaded", "revolutionized", "transformed", "disrupted",
+            "cutting-edge", "best practices", "game-changer", "move the needle",
+        ]
+        marketing_count = 0
+        for exp in candidate.experiences[:3]:
+            if exp.description:
+                desc_lower = exp.description.lower()
+                marketing_count += sum(1 for phrase in marketing_phrases if phrase in desc_lower)
+
+        if marketing_count >= 5:
+            red_flags.append(f"Job descriptions use excessive marketing-speak ({marketing_count} phrases)")
+            severity = max(severity, "medium")
+
+        # Determine result
+        if red_flags:
+            deduction = self.OVERSELLING_SEVERITY_DEDUCTIONS.get(severity, 20)
+            return LogicGateEvaluation(
+                gate_name="Gate 6: Profile Overselling",
+                result=LogicGateResult.DEDUCT_POINTS,
+                reason="; ".join(red_flags),
+                points_deducted=deduction,
+            )
+        else:
+            return LogicGateEvaluation(
+                gate_name="Gate 6: Profile Overselling",
+                result=LogicGateResult.PASS,
+                reason="Profile appears authentic with appropriate level of detail",
+                points_deducted=0,
+            )
 
 
 def evaluate_candidate(

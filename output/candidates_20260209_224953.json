@@ -1,0 +1,783 @@
+{
+  "metadata": {
+    "job_title": "Backend Engineer",
+    "generated_at": "2026-02-09T22:49:53.425662",
+    "total_evaluated": 11,
+    "solid_count": 0,
+    "mid_count": 10,
+    "hard_pass_count": 1
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Wilson B.",
+      "linkedin_url": "https://www.linkedin.com/in/wilson-berkow",
+      "headline": "Senior Software Engineer (GPU Compiler) at Apple",
+      "current_role": "Unknown at Apple",
+      "location": "Berkeley, California, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 63.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 35,
+          "weighted": 10.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Wilson is a strong systems engineer with deep performance and compiler expertise at a FAANG company and solid language breadth (Golang, TypeScript, Python). However, his profile lacks explicit, verifiable backend production experience (APIs, databases, cloud scaling, CI/CD) needed for an immediate backend lead role without some onboarding or proof of backend system deliveries.",
+      "strengths": [
+        "Deep systems and performance engineering experience (GPU compiler at Apple).",
+        "Strong employer pedigree (Apple, Bloomberg, Jane Street, UC Berkeley).",
+        "Broad language and tooling familiarity including Golang, TypeScript, Python, Docker, and SQL."
+      ],
+      "concerns": [
+        "Limited explicit, demonstrable experience building and operating backend systems: API design, database schema ownership, cloud-native scaling, and infra/ops responsibilities are not detailed.",
+        "Sparse public/OSS footprint or linked code to verify code style, testing practices, and large-system contributions."
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Timothy Lan",
+      "linkedin_url": "https://www.linkedin.com/in/timothylan",
+      "headline": "Uber Software Engineer | Ex-Amazon, GoPuff | Full-Stack / Backend",
+      "current_role": "Unknown at Uber",
+      "location": "Sunnyvale, California, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 62.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 62,
+          "weighted": 18.6
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 41,
+          "weighted": 10.2
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": "Headline includes multiple employers and 'Full-Stack / Backend' but is factual rather than exaggerated; no strong signs of overselling."
+        }
+      },
+      "summary": "Timothy appears to be a strong backend-focused engineer with hands-on Golang and TypeScript experience and measurable impact at high-quality employers (Amazon, Uber). He fits the technical needs of a backend engineer role well, though public code evidence and longer-tenure signals are limited.",
+      "strengths": [
+        "Demonstrated backend and cloud experience at Tier-1 companies (Amazon, Uber) with measurable business impact (coverage maps, performance and sync improvements).",
+        "Hands-on with Golang and TypeScript plus familiarity with Python, AWS, and full-stack integration\u2014matches core technical requirements.",
+        "Experience shipping large launches (country launches, public-facing tools) showing product-facing engineering and cross-team collaboration."
+      ],
+      "concerns": [
+        "Multiple short-tenure roles and gaps raise questions about long-term stability on a single codebase or ownership of large systems.",
+        "No publicly visible code/OSS contributions or detailed system design metrics (latency, QPS, architecture diagrams) provided to evaluate code and large-scale design expertise."
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Yi Feng",
+      "linkedin_url": "https://www.linkedin.com/in/fyisfe",
+      "headline": "Software Engineer II @ PayPal | M.S.-SE @ CMU",
+      "current_role": "Unknown at PayPal",
+      "location": "San Jose, California, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 60.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 57,
+          "weighted": 14.2
+        },
+        "Code & Contribution Quality": {
+          "score": 60,
+          "weighted": 9.0
+        },
+        "Educational Foundation": {
+          "score": 85,
+          "weighted": 4.2
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Yi Feng is a strong mid\u2011level backend candidate with formal CS/MS training and hands-on experience in Golang, databases, and cloud services at reputable employers (PayPal, Amazon). The resume lacks measurable technical outcomes and public code artifacts, so while skills align well, confirmation of large-scale system design and performance ownership is needed.",
+      "strengths": [
+        "Solid backend technology stack (Golang, multiple databases, AWS/DynamoDB) and MS from CMU.",
+        "Credible employer background (PayPal, Amazon) and real OSS contribution via Google Summer of Code.",
+        "Familiarity with both backend and some frontend tools suggests good cross-functional integration capability."
+      ],
+      "concerns": [
+        "Resume provides few quantifiable technical metrics or clear examples of system-scale design/performance impact.",
+        "Short tenures and limited public portfolio/GitHub evidence make it harder to assess long-running ownership or code-quality consistency."
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Xilei Wang",
+      "linkedin_url": "https://www.linkedin.com/in/xilei-wang-998565120",
+      "headline": "Software Development Engineer at Block",
+      "current_role": "Unknown at Block",
+      "location": "San Jose, California, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 59.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 35,
+          "weighted": 10.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 57,
+          "weighted": 14.2
+        },
+        "Code & Contribution Quality": {
+          "score": 45,
+          "weighted": 6.8
+        },
+        "Educational Foundation": {
+          "score": 85,
+          "weighted": 4.2
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Strong backend engineer with proven experience in Golang, Java/TypeScript and cloud/serverless backends at top-tier companies. Good fit technically for a backend engineer role focused on scalable APIs and real-time systems, though public/verifiable metrics and visible code contributions are limited.",
+      "strengths": [
+        "Deep backend experience in Golang and Java with exposure to gRPC, Protocol Buffers and Prometheus integration.",
+        "Worked at top-tier employers (Amazon, Google, Block) on product-facing backend systems and serverless/cloud services.",
+        "Relevant domain experience in real-time monitoring and transaction/cash compliance systems \u2014 aligns with fintech/crypto backends."
+      ],
+      "concerns": [
+        "Lack of quantitative, falsifiable metrics (performance numbers, user impact, before/after results) in work descriptions.",
+        "No publicly verifiable code/OSS contributions or linked portfolio to assess code style, architecture decisions, and test coverage."
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Siying J.",
+      "linkedin_url": "https://www.linkedin.com/in/siying-j-29bab820a",
+      "headline": "Sr. software engineer",
+      "current_role": "Unknown at Walmart",
+      "location": "San Francisco Bay Area",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 56.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 50,
+          "weighted": 15.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 37,
+          "weighted": 9.2
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 85,
+          "weighted": 4.2
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Strong candidate with solid backend experience at Tier-1 companies and a top CS degree; shows relevant AWS and backend API work, TypeScript, and listed Golang skills. However, there is limited verifiable evidence of production Golang API development, sparse quantitative impact metrics, and no public code to evaluate implementation quality.",
+      "strengths": [
+        "Proven employment at high-quality engineering organizations (Amazon, Activision, Walmart).",
+        "Broad backend and cloud experience (AWS, CloudFormation, DynamoDB, Kubernetes) and familiarity with TypeScript and system design.",
+        "Education from Carnegie Mellon University indicating strong CS fundamentals."
+      ],
+      "concerns": [
+        "Limited verifiable evidence of production Golang API development despite Golang listed in skills.",
+        "Few quantitative impact metrics or performance/scale measurements in descriptions.",
+        "No public GitHub/OSS contributions provided to assess code quality and architecture choices."
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Chase Huxley",
+      "linkedin_url": "https://www.linkedin.com/in/hchase0001",
+      "headline": "Senior Software Engineer ",
+      "current_role": "Unknown at Square",
+      "location": "San Francisco Bay Area",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 56.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 35,
+          "weighted": 5.2
+        },
+        "Educational Foundation": {
+          "score": 85,
+          "weighted": 4.2
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": "Headline is concise ('Senior Software Engineer'); skills list is broad but appropriate for a senior backend engineer."
+        }
+      },
+      "summary": "Chase is a strong backend candidate with deep experience in Golang, TypeScript, microservices, and cloud infrastructure from top-tier companies, making him a good fit for a scalable backend engineering role. The main gap is a lack of verifiable, quantifiable technical outcomes or public code to fully validate impact and code style.",
+      "strengths": [
+        "Proven experience at top-tier tech companies (Square, Uber, DoorDash, Shopify, Asana).",
+        "Strong backend stack: Golang, TypeScript, microservices, PostgreSQL, AWS, Terraform.",
+        "Solid educational background (MS Stanford, BS Georgia Tech) and long-tenured roles indicating stability."
+      ],
+      "concerns": [
+        "No measurable technical metrics or documented impact (latency improvements, throughput, user metrics) in the profile.",
+        "No visible public code/OSS contributions to assess code quality, testing practices, or architectural design decisions."
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Nishesh Chakrapani",
+      "linkedin_url": "https://www.linkedin.com/in/nishesh-chakrapani",
+      "headline": "Software Engineer @ Bloomberg",
+      "current_role": "Unknown at Bloomberg",
+      "location": "New York, New York, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 55.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 35,
+          "weighted": 10.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 46,
+          "weighted": 11.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 75,
+          "weighted": 3.8
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Nishesh is a strong backend/cloud engineer with hands-on experience in Golang, TypeScript, AWS serverless, and systems-level work (rate-limiting, data-sync). He is a good fit for a backend engineer role focused on cloud-native, scalable systems, though additional measurable outcomes and public code samples would improve confidence in seniority and code quality.",
+      "strengths": [
+        "Practical cloud-native experience (AWS serverless, CDK/CloudFormation) and backend system design (rate limiting, data sync).",
+        "Familiarity with Golang and TypeScript plus multiple backend languages (Python, Java) \u2014 aligns with role tech stack.",
+        "Employment history at high\u2011rigor organizations (Bloomberg, Amazon, Goldman Sachs) indicates strong engineering discipline."
+      ],
+      "concerns": [
+        "Lack of measurable, falsifiable technical metrics (no performance numbers, user impact, or before/after results).",
+        "No public code/OSS footprint provided to evaluate code style, testing practices, or architecture decisions in detail."
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Alexander Wu",
+      "linkedin_url": "https://www.linkedin.com/in/azwu",
+      "headline": "Databricks | Toastmasters AD & IPP | Cal Alum",
+      "current_role": "Unknown at Databricks",
+      "location": "San Francisco Bay Area",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 55.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 35,
+          "weighted": 5.2
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": "Headline is concise (Databricks | Toastmasters AD & IPP | Cal Alum) and not overloaded with technical buzzwords; not a strong oversell."
+        }
+      },
+      "summary": "Alexander has a strong academic background and verifiable systems/crypto engineering experience (Berkeley RISE Lab) plus employment at Databricks, which indicates solid backend chops. However, the profile lacks explicit evidence of Golang and TypeScript experience, measurable impact metrics, and public code contributions, making him a promising but unproven fit for a Golang/TypeScript-focused backend engineer role without further verification.",
+      "strengths": [
+        "Strong formal education (MS and BS from UC Berkeley) and research experience in cryptographic systems (zkSNARKs) using C++/Rust.",
+        "Employment at Databricks signals experience at scale and exposure to data/cloud engineering practices.",
+        "Broad language exposure (Python, Java, C, Rust) and familiarity with backend concepts (REST, GraphQL, SQL, PySpark)."
+      ],
+      "concerns": [
+        "No explicit Golang or TypeScript experience listed, which are core required skills for this role.",
+        "Lack of measurable, falsifiable technical metrics and absence of public code/OSS contributions to validate code quality and system-level impact."
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Phoebe Li",
+      "linkedin_url": "https://www.linkedin.com/in/phoebeli503",
+      "headline": "Software Engineer @ Otter.ai | UC Berkeley",
+      "current_role": "Unknown at Otter.ai",
+      "location": "San Francisco Bay Area",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 51.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 39,
+          "weighted": 9.8
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Phoebe has strong signals for backend engineering (Go, TypeScript, Kafka, gRPC, cloud infra) and experience at high-quality employers, making her a promising candidate for this Backend Engineer role; however, the profile lacks verifiable technical metrics and public code evidence, and recent tenures are short.",
+      "strengths": [
+        "Relevant backend tech stack (Go, gRPC, Kafka, Temporal, TypeScript, MySQL)",
+        "Experience at established, rigorous engineering organizations (Meta, Datadog, Otter.ai)",
+        "Strong CS foundation (UC Berkeley) and exposure to infra and privacy/AI-adjacent domains"
+      ],
+      "concerns": [
+        "Few or no verifiable technical metrics or measurable impact in role descriptions",
+        "Short, frequent role tenures and limited public code/OSS footprint to evaluate code quality"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Aditya Agarwal",
+      "linkedin_url": "https://www.linkedin.com/in/adityaagrwl",
+      "headline": "Software Engineer at Arista Networks",
+      "current_role": "Unknown at Arista Networks",
+      "location": "San Francisco Bay Area",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 50.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 43,
+          "weighted": 10.8
+        },
+        "Code & Contribution Quality": {
+          "score": 15,
+          "weighted": 2.2
+        },
+        "Educational Foundation": {
+          "score": 85,
+          "weighted": 4.2
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Aditya has a strong academic background (CMU) and solid engineering experience at tier-1 networking companies with relevant backend languages and tooling (Golang, TypeScript, Kubernetes). The profile lacks measurable technical accomplishments and public code artifacts, but he appears well-suited for backend engineering work at scale; further screening should probe specific API/DB designs, performance tuning examples, and code samples.",
+      "strengths": [
+        "Strong academic foundation in OS and distributed systems (CMU Master's).",
+        "Relevant language/tool set: Golang, TypeScript/Node.js, Kubernetes, Docker, Terraform.",
+        "Experience at reputable, engineering-driven employers (Arista, Broadcom, VMware, Citrix) implying exposure to large-scale systems."
+      ],
+      "concerns": [
+        "No verifiable metrics or concrete, measurable outcomes in the profile (performance improvements, user impact, benchmarks).",
+        "No public code or OSS contributions listed to evaluate code quality, architecture, or idiomatic use of Golang/TypeScript."
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "Matt A.",
+      "linkedin_url": "https://www.linkedin.com/in/matt-au",
+      "headline": "Software Engineer at Robinhood",
+      "current_role": "Unknown at Robinhood",
+      "location": "San Francisco, California, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 41.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 24,
+          "weighted": 6.0
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Matt appears to be a competent backend engineer with strong signal from employers (Robinhood, Coinbase, Amazon) and relevant language/DB skills (Golang, TypeScript, Python, Postgres). However, the profile lacks measurable accomplishments, public code, and detailed descriptions of system-level ownership.",
+      "strengths": [
+        "Direct experience at high-profile fintech/crypto companies (Robinhood, Coinbase, Amazon).",
+        "Technical skillset maps well to the role: Golang, TypeScript, Python, SQL/Postgres, AWS.",
+        "Strong academic background (UC Berkeley CS) supporting fundamentals."
+      ],
+      "concerns": [
+        "No verifiable technical metrics or specific accomplishments (latency, throughput, scale, impact) in the profile.",
+        "Sparse evidence of public contributions or code quality (no linked GitHub/OSS), and several very short early-tenure roles that warrant clarification."
+      ]
+    }
+  ]
+}

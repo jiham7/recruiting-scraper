@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer (Real-time / High-Performance) \u2014 Solana / DeFi",
+    "generated_at": "2026-01-26T23:40:51.895261",
+    "total_evaluated": 2,
+    "solid_count": 0,
+    "mid_count": 1,
+    "hard_pass_count": 1
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Dave Combs",
+      "linkedin_url": "https://www.linkedin.com/in/dave-combs-474230",
+      "headline": "UI Engineer at Maxime.Tools",
+      "current_role": "Unknown at Maxime Tools",
+      "location": "Mountain View, California, United States",
+      "is_open_to_work": true,
+      "classification": "MID",
+      "final_score": 53.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 85,
+          "weighted": 21.2
+        },
+        "Career Trajectory & Depth": {
+          "score": 61,
+          "weighted": 15.2
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Dave is a seasoned UI engineer with long-term experience in front-end systems and early, deep exposure to WebSockets and real-time monitoring (Kaazing). However, there is limited evidence of recent high-throughput, trading/DeFi-specific work, advanced TypeScript/type-level expertise, or verifiable performance engineering metrics required for this role.",
+      "strengths": [
+        "Extensive front-end experience across many years and large enterprise applications.",
+        "Direct background with WebSockets and real-time monitoring tooling (Kaazing Console).",
+        "Track record of leadership roles (lead engineer, staff) and building large SPAs."
+      ],
+      "concerns": [
+        "No concrete, measurable performance metrics (throughput/latency, updates/sec) or examples of handling megabits/sec streams in the browser.",
+        "No explicit DeFi/crypto or Solana experience and limited evidence of trading/time-series dashboard work.",
+        "Lack of publicly verifiable code, OSS contributions, or detailed evidence of advanced TypeScript, WebAssembly, or modern high-performance browser techniques."
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Brandon Robinson",
+      "linkedin_url": "https://www.linkedin.com/in/robinsonbrandon",
+      "headline": "Impact-Driven Front-End Engineer | Expert in React.js, JavaScript & TypeScript | Crafting Scalable, User-Centric Solutions Across Diverse Tech Domains",
+      "current_role": "Unknown at Freelance (Self employed)",
+      "location": "New York, New York, United States",
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 29.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 50,
+          "weighted": 15.0
+        },
+        "Employer Entity Verification": {
+          "score": 80,
+          "weighted": 20.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 28,
+          "weighted": 7.0
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "DEDUCT_POINTS",
+          "reason": "Headline contains strong self-promotional language ('Expert') and multiple technologies separated by pipes, which matches the profile overselling red flag pattern."
+        }
+      },
+      "summary": "Brandon is a competent frontend React/TypeScript engineer with credible employer experience and delivery of production UIs, but he lacks demonstrable experience in high-throughput real-time systems, WebSockets at scale, and DeFi/Solana domain expertise required for this role.",
+      "strengths": [
+        "Solid React and TypeScript frontend experience with production deployments and reusable components.",
+        "Experience at reputable organizations (FBI, Availity, Marriott) suggesting familiarity with mature engineering processes.",
+        "Practical full-stack/deployment experience (Node.js, AWS, micro-frontends) and delivered client-facing projects."
+      ],
+      "concerns": [
+        "No evidence of high-throughput real-time work (WebSockets, permessage-deflate, batched updates, Web Workers, SharedArrayBuffer) or performance profiling at the scale required.",
+        "No demonstrable DeFi/crypto/Solana experience or trading/dashboard domain expertise; limited telemetry/streaming pipeline exposure.",
+        "Lack of public code/OSS contributions or technical artifacts to verify deep TypeScript generics, complex perf optimizations, or system-level benchmarks."
+      ]
+    }
+  ]
+}

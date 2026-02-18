@@ -1,0 +1,357 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer (Real-time / DeFi / Solana)",
+    "generated_at": "2026-01-23T01:52:55.235560",
+    "total_evaluated": 5,
+    "solid_count": 0,
+    "mid_count": 1,
+    "hard_pass_count": 4
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Damon Rocha",
+      "linkedin_url": "https://www.linkedin.com/in/dmr4414",
+      "headline": "Fullstack Rust/React Software Engineer at NV5 Geospatial Software with expertise in robotics and embedded systems.",
+      "current_role": "Unknown at NV5 Geospatial Software",
+      "location": "Hale, Michigan, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 61.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 50,
+          "weighted": 15.0
+        },
+        "Employer Entity Verification": {
+          "score": 85,
+          "weighted": 21.2
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 55,
+          "weighted": 8.2
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Damon is a strong generalist with a solid systems and embedded background, Rust and WASM exposure, and some web3/Solidity experience. However, there is limited evidence of the specific high-performance frontend, large-scale WebSocket streaming, and real-time visualization experience required for this role.",
+      "strengths": [
+        "Strong systems and engineering foundation (M.S. from Georgia Tech) and experience across Rust, React, TypeScript and embedded systems.",
+        "Practical exposure to Rust\u2192WASM and web3/Solidity work, indicating ability to bridge low-level and frontend code.",
+        "Demonstrated product impact with measurable business metrics and experience in team leadership/mentoring."
+      ],
+      "concerns": [
+        "No clear, verifiable experience building high-throughput browser pipelines, WebSocket streaming at scale, or dashboards that render 100+ updates/sec with profiling evidence.",
+        "Limited public technical footprint (OSS, benchmarks, or detailed performance-oriented artifacts) showing the advanced frontend and visualization skills the role requires."
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Merhawit Gubsa",
+      "linkedin_url": "https://www.linkedin.com/in/merhawit-gubsa",
+      "headline": "Frontend Web Developer at Dell Technologies",
+      "current_role": "Unknown at Dell Technologies",
+      "location": "Emeryville, California, United States",
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 47.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 41,
+          "weighted": 10.2
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 75,
+          "weighted": 3.8
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Merhawit is a competent frontend developer with solid React experience and an MS in Computer Science, currently at Dell. However, she lacks verifiable, high-performance realtime/crypto trading experience and concrete metrics or public contributions that demonstrate the specific skills required for this role.",
+      "strengths": [
+        "Strong frontend foundation with React, Redux, TypeScript and familiar with performance tooling (Chrome DevTools, React Profiler).",
+        "Formal CS education (Master's) and multi-year professional experience including at a large enterprise (Dell).",
+        "Experience across web and mobile (React Native), testing (Jest), and modern frontend tooling and best practices."
+      ],
+      "concerns": [
+        "No documented experience with production-scale WebSockets, reconnection/replay logic, compression (permessage-deflate), or binary serialization (MessagePack/Protobuf).",
+        "No evidence of working on real-time/high-throughput dashboards (100+ updates/sec), DeFi/crypto or Solana ecosystem, WebAssembly, Web Workers, or public code/metrics to verify high-performance work."
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Daniyal Aamir",
+      "linkedin_url": "https://www.linkedin.com/in/daamir",
+      "headline": "Frontend / UI Software Engineer at Cybermonic",
+      "current_role": "Unknown at Cybermonic",
+      "location": "Ashburn, Virginia, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 47.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 60,
+          "weighted": 15.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 56,
+          "weighted": 14.0
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Daniyal is a strong React/TypeScript frontend engineer with experience owning frontend architecture and building large, state-driven visualizations. However, his profile lacks explicit, verifiable experience with high-throughput realtime streams, WebSocket scaling/serialization details, and DeFi/financial market infrastructure required for this role.",
+      "strengths": [
+        "Proven frontend architecture and ownership experience (founding frontend engineer).",
+        "Strong React/TypeScript and large-scale visualization background (graph UIs, AntV G6, complex state).",
+        "Experience integrating streaming AI/LLM UX patterns and building scalable UI patterns with Redux/RTK."
+      ],
+      "concerns": [
+        "No explicit evidence of production-scale WebSocket design, reconnection/replay logic, permessage-deflate or binary serialization (MessagePack/Protobuf) experience.",
+        "No demonstrated work on real-time trading/DeFi/market-making dashboards or handling megabits/sec of compressed time-series data; limited public code/OSS to verify performance engineering claims."
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Priyanka B",
+      "linkedin_url": "https://www.linkedin.com/in/priyankab1",
+      "headline": "\"Actively looking for opportunities as a Front-End Developer.\"",
+      "current_role": "Unknown at Bayer",
+      "location": "United States",
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 45.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 37,
+          "weighted": 9.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 90,
+          "weighted": 4.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Priyanka is a seasoned frontend engineer with solid large-employer experience and an advanced academic background, but her resume lacks evidence of the specialized, high-performance real-time, and crypto/DeFi skills required for this role. She could be a candidate for frontend work generally, but would need demonstrable experience (WebSockets at scale, binary serialization, Web Workers/WASM, profiling for 100+ updates/sec) to be a strong fit.",
+      "strengths": [
+        "Strong frontend background with React/Angular experience and exposure to large enterprise environments (Bayer, CMS, Centene, Bank of America).",
+        "Advanced academic credentials (PhD) and breadth of cloud/AWS experience that support systems thinking.",
+        "Experience with accessibility, responsive UIs, and standard frontend best practices."
+      ],
+      "concerns": [
+        "No concrete evidence of real-time/streaming work: no production WebSocket, reconnection/replay, or high-throughput browser processing details.",
+        "Missing demonstrable experience with binary serialization (MessagePack/Protobuf), Web Workers/WASM, Canvas/SVG high-update visualizations, and public code artifacts or metrics to validate performance claims."
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Sridivya Pandravada",
+      "linkedin_url": "https://www.linkedin.com/in/sridivya-pandravada-043418319",
+      "headline": "Sr Software Engineer/ Sr UI Full Stack Developer",
+      "current_role": "Unknown at Nielsen",
+      "location": "Katy, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 42.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 85,
+          "weighted": 21.2
+        },
+        "Career Trajectory & Depth": {
+          "score": 41,
+          "weighted": 10.2
+        },
+        "Code & Contribution Quality": {
+          "score": 25,
+          "weighted": 3.8
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Sridivya is a competent React/TypeScript full-stack/frontend engineer with experience at recognized employers, but her profile lacks evidence of the specialized, high-performance real-time, WebSocket, binary-serialization, WebAssembly, and DeFi/Solana experience required for this role. She would need demonstrable experience with streaming systems, compression/binary formats, heavy browser performance tuning, and domain knowledge to be a strong fit.",
+      "strengths": [
+        "Solid React/TypeScript and full-stack frontend background (Next.js, Redux, REST/GraphQL).",
+        "Experience at established employers (e.g., Nielsen) indicating production environment exposure.",
+        "Familiarity with modern web tooling and cloud basics (AWS, Docker, Jest) suitable for general frontend work."
+      ],
+      "concerns": [
+        "No explicit experience with high-throughput real-time streams, WebSocket architectures, reconnection/replay logic, or permessage-deflate framing/compression.",
+        "No evidence of performance engineering at 100+ updates/sec, Canvas/D3 implementations, WebWorkers/WASM usage, or binary serialization (MessagePack/Protobuf)."
+      ]
+    }
+  ]
+}

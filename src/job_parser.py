@@ -22,6 +22,7 @@ Return a JSON object with these fields:
     "years_experience_max": <maximum years or null>,
     "seniority_levels": ["List of appropriate seniority levels: entry, senior, manager, director, vp, cxo"],
     "locations": ["List of locations if specified, or empty"],
+    "location_type": "on-site, remote, or hybrid (if not specified, use null)",
     "industries": ["Relevant industries: technology, financial services, cryptocurrency, etc."],
     "companies_preferred": ["Types of companies or specific company names that would be good backgrounds"],
     "education_requirements": ["Education requirements if any"],
@@ -30,6 +31,18 @@ Return a JSON object with these fields:
 }}
 
 Be specific and thorough. For technical roles, extract specific technologies, frameworks, and system requirements.
+
+For location_type:
+- Use "on-site" if the job requires working from a specific office location
+- Use "remote" if the job is fully remote or work-from-home
+- Use "hybrid" if the job allows a mix of remote and office work
+- If not specified in the job description, use null
+
+IMPORTANT for locations field:
+- Only include actual city/state/country names, NOT "Remote" or "Hybrid" or "On-site"
+- For remote jobs, extract preferred cities if mentioned (e.g., "Remote (prefer San Francisco, Miami)" -> ["San Francisco", "Miami"])
+- If remote with no location preferences, leave locations empty []
+- Always extract actual geographic locations, never status words like "Remote"
 
 JOB DESCRIPTION:
 {job_description}
@@ -73,9 +86,9 @@ class JobParser:
             # Try OpenAI format first
             if hasattr(self.ai_client, 'chat'):
                 response = self.ai_client.chat.completions.create(
-                    model="gpt-4o",
+                    model="gpt-5-mini",
                     messages=[{"role": "user", "content": prompt}],
-                    temperature=0.1,
+                    # Note: gpt-5-mini only supports temperature=1
                 )
                 content = response.choices[0].message.content
             # Try Anthropic format
@@ -133,6 +146,7 @@ class JobParser:
             years_experience_max=data.get("years_experience_max"),
             seniority_levels=data.get("seniority_levels", []),
             locations=data.get("locations", []),
+            location_type=data.get("location_type"),
             industries=data.get("industries", []),
             companies_preferred=data.get("companies_preferred", []),
             education_requirements=data.get("education_requirements", []),

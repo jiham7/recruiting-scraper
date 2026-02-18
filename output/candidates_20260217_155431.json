@@ -1,0 +1,1581 @@
+{
+  "metadata": {
+    "job_title": "Backend Engineer",
+    "generated_at": "2026-02-17T15:54:31.153865",
+    "total_evaluated": 19,
+    "solid_count": 0,
+    "mid_count": 9,
+    "hard_pass_count": 10
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Kyle Huntsman",
+      "linkedin_url": "https://www.linkedin.com/in/huntsmankyle",
+      "headline": "Senior Software Engineer",
+      "current_role": "Unknown at Coinbase",
+      "location": "Phoenix, Arizona, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Coinbase",
+        "Unknown @ Coinbase",
+        "Unknown @ Protocol Labs",
+        "Unknown @ meltmedia",
+        "Unknown @ meltmedia",
+        "Unknown @ Claimtrak"
+      ],
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 69.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 50,
+          "weighted": 15.0
+        },
+        "Employer Entity Verification": {
+          "score": 92,
+          "weighted": 23.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 76,
+          "weighted": 19.0
+        },
+        "Code & Contribution Quality": {
+          "score": 65,
+          "weighted": 9.8
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": "Profile lists multiple relevant technologies but the headline is concise ('Senior Software Engineer') and accomplishments are substantive rather than mere buzzword lists."
+        }
+      },
+      "summary": "Kyle is a strong backend engineer with practical experience in Go, TypeScript integration, AWS serverless architectures, and decentralized storage (Filecoin). He aligns well with this role's technical stack and domain (crypto/web3 and cloud-native backends), though public metrics and visible code artifacts are limited.",
+      "strengths": [
+        "Hands-on backend experience in Golang and TypeScript-backed systems, including building clients and APIs",
+        "Proven work on cloud-native/serverless architectures and distributed systems (Filecoin, AWS serverless)",
+        "Experience at reputable organizations (Protocol Labs, Coinbase) indicating exposure to production-grade engineering practices"
+      ],
+      "concerns": [
+        "Profile lacks measurable, falsifiable technical metrics (latency, throughput, user/business impact) for many accomplishments",
+        "No public GitHub/OSS links or clear PR history provided to validate code quality and contributions",
+        "Some role details (specific responsibilities at Coinbase) are ambiguous, limiting full assessment of recent work"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Xinsong Cui",
+      "linkedin_url": "https://www.linkedin.com/in/xinsong-cui",
+      "headline": "Software Engineer at Google",
+      "current_role": "Unknown at Google",
+      "location": "Mountain View, California, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Google",
+        "Unknown @ Amazon Web Services (AWS)",
+        "Unknown @ 2K",
+        "Unknown @ Coinbase"
+      ],
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 67.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 35,
+          "weighted": 10.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 76,
+          "weighted": 19.0
+        },
+        "Code & Contribution Quality": {
+          "score": 70,
+          "weighted": 10.5
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Strong backend engineer candidate with proven experience at top-tier companies and a technology stack that closely matches this role (Golang, TypeScript, gRPC/REST, databases, Kubernetes). Primary gap is limited explicit, verifiable metrics and a public code portfolio to fully assess individual technical impact.",
+      "strengths": [
+        "Direct experience with Golang, TypeScript, microservices, gRPC/REST, and multiple DB technologies.",
+        "Worked at high-engineering-rigor employers (Google, AWS, Coinbase) and on scalable backend/SDK projects.",
+        "Familiarity with cloud-native tooling (Kubernetes, Redis, DynamoDB, PostgreSQL) and performance-focused systems."
+      ],
+      "concerns": [
+        "Profile lacks detailed, falsifiable technical metrics (latency, throughput, before/after improvements) to quantify impact.",
+        "No direct public GitHub or linked OSS portfolio provided to inspect code quality and architecture decisions."
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Vadim Kim",
+      "linkedin_url": "https://www.linkedin.com/in/vkim",
+      "headline": "SWE @ Tesla, Ex. Coinbase, GitHub, Figma, Fiveamp",
+      "current_role": "Unknown at Tesla",
+      "location": "Austin, Texas, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Tesla",
+        "Unknown @ Coinbase",
+        "Unknown @ GitHub",
+        "Unknown @ Figma",
+        "Unknown @ Fiveamp",
+        "Unknown @ Fiveamp"
+      ],
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 63.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 62,
+          "weighted": 18.6
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 33,
+          "weighted": 8.2
+        },
+        "Code & Contribution Quality": {
+          "score": 65,
+          "weighted": 9.8
+        },
+        "Educational Foundation": {
+          "score": 70,
+          "weighted": 3.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Vadim is a strong backend-capable engineer with proven Go, gRPC, Kafka, Postgres and TypeScript experience at Tier\u20111 companies, making him a very good fit for this Backend Engineer role. Primary concerns are short tenures and limited public code/OSS to independently verify depth of long-term ownership.",
+      "strengths": [
+        "Hands-on Golang backend experience with gRPC, Kafka, Postgres and AWS in production at Coinbase and GitHub",
+        "Cross-functional full\u2011stack capability (TypeScript/React frontends + backend services) enabling smooth backend/frontend integration",
+        "Track record at high\u2011credibility employers (Tesla, Coinbase, GitHub, Figma) with measurable performance and business impacts"
+      ],
+      "concerns": [
+        "Multiple short stints (several roles under a year) \u2014 unclear long-term ownership and stability",
+        "No public OSS portfolio or links provided to independently assess code quality and architectural approach"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Sungho Yoo",
+      "linkedin_url": "https://www.linkedin.com/in/sungho-yoo-5728688b",
+      "headline": "Software Engineer @ FalconX",
+      "current_role": "Unknown at FalconX",
+      "location": "Brooklyn, New York, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ FalconX",
+        "Unknown @ Something New",
+        "Unknown @ Coinbase",
+        "Unknown @ WePay",
+        "Unknown @ Amazon",
+        "Unknown @ The Johns Hopkins University",
+        "Unknown @ Corning Incorporated",
+        "Unknown @ The Johns Hopkins University",
+        "Unknown @ The Johns Hopkins University"
+      ],
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 59.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 57,
+          "weighted": 14.2
+        },
+        "Code & Contribution Quality": {
+          "score": 55,
+          "weighted": 8.2
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Sungho has strong backend and data-platform experience at reputable companies (Coinbase, Amazon, FalconX) and lists Golang and TypeScript among skills, making him a good fit for backend engineering in crypto/fintech contexts. Missing public code and few quantifiable outcomes are the main gaps to validate depth and style.",
+      "strengths": [
+        "Proven experience at high-rigor companies (Coinbase, Amazon) building backend and data-platform systems",
+        "Backend/platform specialization (workflow orchestration, data ingress, RBAC, streaming pipelines) aligned with scalable systems work",
+        "Relevant domain experience in crypto/fintech which maps well to trading and high-performance backend requirements"
+      ],
+      "concerns": [
+        "Lack of publicly verifiable code or OSS contributions to assess code quality and architecture patterns",
+        "Most role descriptions lack quantitative metrics (latency, throughput, user impact), making technical impact hard to verify",
+        "Several short tenures in 2025\u20132026 which merit clarification on role depth and reason for transitions"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Lucas Crostarosa",
+      "linkedin_url": "https://www.linkedin.com/in/lucas-crostarosa",
+      "headline": "Senior Software Engineer @ Coinbase",
+      "current_role": "Unknown at Coinbase",
+      "location": "Denver, Colorado, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Coinbase",
+        "Unknown @ Coinbase",
+        "Unknown @ HumanIT Solutions",
+        "Unknown @ AVIO Consulting",
+        "Unknown @ KPMG",
+        "Unknown @ Customer Tech Solutions",
+        "Unknown @ Rachio",
+        "Unknown @ Rachio",
+        "Unknown @ Rachio",
+        "Unknown @ MillerCoors",
+        "Unknown @ Tire Kingdom"
+      ],
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 58.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 35,
+          "weighted": 10.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 61,
+          "weighted": 15.2
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 50,
+          "weighted": 2.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Strong candidate for platform, DevOps, or cloud-native infrastructure engineering roles with demonstrated experience at Coinbase and solid AWS/Kubernetes/observability skills. Less suitable as-is for a pure backend engineer role that requires hands-on Go and TypeScript service development and documented API/backend code contributions.",
+      "strengths": [
+        "Deep cloud and platform engineering experience (AWS migrations, Kubernetes, Terraform)",
+        "Proven experience building deployment patterns, CI/CD, observability and reliability improvements",
+        "Practical experience operating at scale and enabling developer platform capabilities"
+      ],
+      "concerns": [
+        "No explicit Golang experience or demonstrated Go code\u2014key requirement for this role",
+        "Limited public/backend code artifacts or API design examples to assess service-level engineering and TypeScript backend/frontend integration"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Chen Yu",
+      "linkedin_url": "https://www.linkedin.com/in/chen-yu-039192198",
+      "headline": "Software Engineer at Circle",
+      "current_role": "Unknown at Circle",
+      "location": "Allen, Texas, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Circle",
+      "experience_history": [
+        "Unknown @ Circle",
+        "Unknown @ Circle",
+        "Unknown @ Meta",
+        "Unknown @ Alibaba.com"
+      ],
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 55.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 50,
+          "weighted": 15.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 33,
+          "weighted": 8.2
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 82,
+          "weighted": 4.1
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Chen has strong, relevant experience for a backend engineer role \u2014 Golang, TypeScript, AWS, blockchain/Circle domain experience and concrete productivity-impacting accomplishments. The profile lacks visible public code/OSS contributions and deeper technical metrics (latency/throughput, system scale) that would confirm senior-level systems design expertise.",
+      "strengths": [
+        "Relevant tech stack: Golang, TypeScript, AWS and backend experience aligned to role requirements",
+        "Work history includes high-caliber employers (Circle, Meta, Alibaba) and domain experience in fintech/crypto",
+        "Concrete productivity and impact metrics (time saved, migration counts, faster delivery) demonstrating measurable contribution"
+      ],
+      "concerns": [
+        "Limited publicly verifiable code samples or OSS contributions to assess code quality and architecture skills",
+        "Resume lacks deep system-level metrics (scale, latency, throughput, team sizes) and detailed descriptions of cloud-native/microservices design"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Kenneth Y.",
+      "linkedin_url": "https://www.linkedin.com/in/kenneyan",
+      "headline": "Staff Software Engineer at Coinbase",
+      "current_role": "Unknown at Coinbase",
+      "location": "San Francisco, California, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Coinbase",
+        "Unknown @ Coinbase",
+        "Unknown @ Coinbase",
+        "Unknown @ AirAngels",
+        "Unknown @ Airbnb",
+        "Unknown @ Amazon",
+        "Unknown @ Amazon"
+      ],
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 53.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Kenneth is a strong backend/security-focused engineer with proven employment at Coinbase and Airbnb, deep expertise in Go and cryptography, and experience with cloud-native technologies. The main gaps for this role are a lack of publicly verifiable code or measurable impact metrics in the profile.",
+      "strengths": [
+        "Strong domain experience in crypto/fintech and platform security (public-key cryptography, key management) from Coinbase.",
+        "Relevant technical stack: Go, TypeScript, Kubernetes, Kafka, API development\u2014good match for backend engineering needs.",
+        "Solid formal education (Georgia Tech) and demonstrated specialization in security engineering."
+      ],
+      "concerns": [
+        "Profile lacks concrete, falsifiable technical metrics (performance numbers, user/traffic impact, before/after results) to validate claims.",
+        "No public OSS or portfolio links provided to assess code quality, architecture decisions, or merged contributions."
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Tyler I.",
+      "linkedin_url": "https://www.linkedin.com/in/tylerilunga",
+      "headline": "Senior Software Engineer",
+      "current_role": "Unknown at GenHealth.ai",
+      "location": "New York, New York, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ GenHealth.ai",
+        "Unknown @ Coinbase",
+        "Unknown @ Google",
+        "Unknown @ Google",
+        "Unknown @ Google",
+        "Unknown @ LMU Information Technology Services",
+        "Unknown @ Google",
+        "Unknown @ Google",
+        "Unknown @ Hubster",
+        "Unknown @ Google",
+        "Unknown @ Hypremium.",
+        "Unknown @ Google",
+        "Unknown @ Creamistry",
+        "Unknown @ Beverly Hills High School",
+        "Unknown @ Beach Recovery"
+      ],
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 53.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 48,
+          "weighted": 12.0
+        },
+        "Code & Contribution Quality": {
+          "score": 35,
+          "weighted": 5.2
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Strong candidate for a backend engineering role with relevant language experience (Go, TypeScript) and proven employment at Google and Coinbase. Lacks verifiable technical metrics and public code artifacts \u2014 would benefit from concrete examples of backend systems, APIs, and performance outcomes.",
+      "strengths": [
+        "Experience at top-tier engineering organizations (Google, Coinbase) indicating exposure to scalable systems and strong engineering practices",
+        "Hands-on with Go and TypeScript and familiar with AI/privacy toolchains, aligning with several role preferences",
+        "Full-stack background and privacy/security experience that supports cross-functional collaboration with frontend and product teams"
+      ],
+      "concerns": [
+        "Resume lacks measurable technical metrics (no latency/throughput, user/traffic numbers, or clear before/after impact)",
+        "No public code samples or OSS contributions shown; short tenures across roles make depth and long-term ownership harder to verify"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Duke Pan",
+      "linkedin_url": "https://www.linkedin.com/in/matthewdukepan",
+      "headline": "Software Engineer at PearAI (YC F24) - Prev @Coinbase, Tesla AI, Meta",
+      "current_role": "Unknown at PearAI",
+      "location": "United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ PearAI",
+        "Unknown @ Coinbase",
+        "Unknown @ Coinbase",
+        "Unknown @ Tesla",
+        "Unknown @ Meta",
+        "Unknown @ Coinbase",
+        "Unknown @ Cisco",
+        "Unknown @ Genetec",
+        "Unknown @ Concordia University"
+      ],
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 50.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 35,
+          "weighted": 10.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 30,
+          "weighted": 7.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Strong candidate for a backend engineer role: experienced with Golang, TypeScript, backend systems, and cloud/Kubernetes, and brings domain experience in AI and crypto from top-tier employers. Main uncertainties are short tenures and limited verifiable technical metrics or public code to assess implementation details.",
+      "strengths": [
+        "Experience at high-caliber employers (Meta, Tesla, Coinbase) and YC startup exposure",
+        "Hands-on backend stack: Golang, TypeScript, PostgreSQL/MongoDB, Kubernetes, AWS",
+        "Domain-relevant experience in AI/ML infra and crypto/transaction validation"
+      ],
+      "concerns": [
+        "Many roles have short tenures, raising questions about long-term ownership and stability",
+        "Lack of public/verifiable technical artifacts (GitHub, benchmarks, detailed metrics) to validate code quality and system design",
+        "Resume descriptions are often high-level without latency/throughput metrics, user counts, or concrete before/after impacts"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Juan Carlos Rios",
+      "linkedin_url": "https://www.linkedin.com/in/jcrios021",
+      "headline": "Growth Software Engineer @ Coinbase",
+      "current_role": "Unknown at Coinbase",
+      "location": "San Francisco Bay Area",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Coinbase",
+        "Unknown @ Coinbase",
+        "Unknown @ Coinbase",
+        "Unknown @ Northrop Grumman",
+        "Unknown @ Howard Hughes Medical Institute",
+        "Unknown @ Daily Bruin",
+        "Unknown @ Embry-Riddle Aeronautical University"
+      ],
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 48.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 28,
+          "weighted": 7.0
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 75,
+          "weighted": 3.8
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Juan Carlos has relevant backend technology experience (Go, TypeScript, Docker/Kubernetes, Kafka/Temporal) and credible employer pedigree (Coinbase) that align well with this Backend Engineer role. However, the profile lacks verifiable technical metrics and public code contributions, so further interviewing and code/sample review are recommended to confirm depth and production impact.",
+      "strengths": [
+        "Direct experience with core technologies required by the role (Golang, TypeScript, Docker, Kubernetes, SQL/NoSQL).",
+        "Credible fintech/crypto domain experience via Coinbase and exposure to cloud/native tooling (Kafka, Temporal, Azure).",
+        "Strong formal education (B.S. Computer Engineering, UCLA) and a mix of applied projects (e.g., HHMI computer vision pipeline)."
+      ],
+      "concerns": [
+        "Sparse, non-specific accomplishment metrics and lack of verifiable public code or OSS contributions to validate coding and system-design quality.",
+        "Ambiguous role descriptions and short/fragmented tenures on the resume make progression and exact scope of responsibilities unclear; need technical interview to assess seniority and ownership on scalable systems."
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "Brandon Craig",
+      "linkedin_url": "https://www.linkedin.com/in/iambcraig",
+      "headline": "Solving Problems is Fun",
+      "current_role": "Unknown at Stealth Startup",
+      "location": "Westminster, Colorado, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Stealth Startup",
+        "Unknown @ Coinbase",
+        "Unknown @ Coinbase",
+        "Unknown @ Guild Education",
+        "Unknown @ Wunder Capital",
+        "Unknown @ Tendril",
+        "Unknown @ Tendril",
+        "Unknown @ Braintree",
+        "Unknown @ Braintree",
+        "Unknown @ ReadyTalk",
+        "Unknown @ ChalkTheVote",
+        "Unknown @ Abbott",
+        "Unknown @ The University of Iowa"
+      ],
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 47.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 92,
+          "weighted": 23.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 52,
+          "weighted": 13.0
+        },
+        "Code & Contribution Quality": {
+          "score": 25,
+          "weighted": 3.8
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Brandon appears to be a solid backend engineer with direct fintech/crypto experience (Coinbase) and stated Golang, backend, and database skills \u2014 a good match for this role. However, lack of quantified achievements and limited visible code contributions mean follow-up interviews should focus on concrete system design examples, performance work, and code samples.",
+      "strengths": [
+        "Experience at Coinbase and other established engineering organizations (strong domain relevance to fintech/crypto).",
+        "Stated proficiency in Golang, backend system design, databases, and cloud technologies (AWS, Docker).",
+        "Clear backend specialization and history of working in production financial environments."
+      ],
+      "concerns": [
+        "No specific, verifiable technical metrics or impact statements (performance numbers, user scale, before/after outcomes).",
+        "No publicly visible code/OSS contributions provided to evaluate code quality and style.",
+        "Unclear depth in some preferred areas (Kubernetes, gRPC, TypeScript front-end integration, CI/CD/observability) \u2014 needs probing in interviews."
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Matt A.",
+      "linkedin_url": "https://www.linkedin.com/in/matt-au",
+      "headline": "Software Engineer at Robinhood",
+      "current_role": "Unknown at Robinhood",
+      "location": "San Francisco, California, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Robinhood",
+        "Unknown @ Robinhood",
+        "Unknown @ Coinbase",
+        "Unknown @ Robinhood",
+        "Unknown @ Amazon",
+        "Unknown @ Amazon"
+      ],
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 45.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 41,
+          "weighted": 10.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 85,
+          "weighted": 4.2
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Matt appears to be a strong backend-capable engineer with hands-on experience at high-scale fintech and cloud-first companies and a solid CS education. The main gap is lack of verifiable, quantitative impact or public code to assess technical depth and measurable outcomes.",
+      "strengths": [
+        "Direct experience with relevant backend languages and stack (Golang, TypeScript, Python, PostgreSQL, AWS).",
+        "Employment at high\u2011scale fintech/tech firms (Robinhood, Coinbase, Amazon) indicating exposure to production-grade systems.",
+        "Strong formal education (UC Berkeley CS) supporting core CS fundamentals."
+      ],
+      "concerns": [
+        "No concrete, falsifiable technical metrics or project impact described (performance, latency, user/throughput numbers).",
+        "No public code/OSS contributions or portfolio provided to evaluate code quality and architecture decisions."
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Adam Sanghera",
+      "linkedin_url": "https://www.linkedin.com/in/adamsanghera",
+      "headline": "Software @ Graphite @ Cursor",
+      "current_role": "Unknown at Graphite",
+      "location": "Brooklyn, New York, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "ConsenSys",
+      "experience_history": [
+        "Unknown @ Graphite",
+        "Unknown @ Yogi",
+        "Unknown @ Adam\u2019s Gone Hiking Inc.",
+        "Unknown @ Meta",
+        "Unknown @ Pawp, Inc",
+        "Unknown @ Oscar Health",
+        "Unknown @ New York University",
+        "Unknown @ New York University",
+        "Unknown @ New York University",
+        "Unknown @ Oscar Health",
+        "Unknown @ ConsenSys",
+        "Unknown @ TD",
+        "Unknown @ Trnio Inc",
+        "Unknown @ Flashfoto Inc."
+      ],
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 45.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 28,
+          "weighted": 8.4
+        },
+        "Employer Entity Verification": {
+          "score": 75,
+          "weighted": 18.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 37,
+          "weighted": 9.2
+        },
+        "Code & Contribution Quality": {
+          "score": 35,
+          "weighted": 5.2
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Adam shows solid backend product experience (notably Pawp) and familiarity with relevant technologies (gRPC, PostgreSQL, Docker, AWS) and holds an M.S. in CS; however, explicit, demonstrable Go experience and production metrics are lacking, so he is a moderate fit for a Go-focused backend engineer role. Additional validation (code samples, references, or concrete metrics) would materially improve fit assessment!!!",
+      "strengths": [
+        "Hands-on backend product experience (payment/pharmacy, chat/video platforms) demonstrating end-to-end system work",
+        "Relevant tooling and infra familiarity: gRPC, PostgreSQL, Docker, AWS",
+        "Strong academic foundation (B.S. + M.S. in Computer Science, NYU)"
+      ],
+      "concerns": [
+        "No explicit or verifiable Golang experience shown despite Go being a required skill",
+        "Lack of concrete technical metrics, benchmarks, or code links to evaluate impact and code quality",
+        "Several short-tenure entries and terse role descriptions make career stability and depth harder to assess"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Andrew S.",
+      "linkedin_url": "https://www.linkedin.com/in/saheed-andrew",
+      "headline": "Software Engineer",
+      "current_role": "Unknown at Expedia Group",
+      "location": "Brooklyn, New York, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Expedia Group",
+        "Unknown @ Coinbase",
+        "Unknown @ IBM",
+        "Unknown @ IBM",
+        "Unknown @ IBM",
+        "Unknown @ Hackfest",
+        "Unknown @ BMCC"
+      ],
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 45.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 37,
+          "weighted": 9.2
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Andrew appears to be a strong-backend-capable engineer with real experience at high-quality employers and hands-on exposure to Go, TypeScript, databases and Kubernetes. However, the profile lacks measurable technical outcomes and public code artefacts; interview should probe system design, cloud/gRPC experience, and demonstrable performance/scale work.",
+      "strengths": [
+        "Experience at reputable, high-rigor employers (Coinbase, IBM, Expedia)",
+        "Relevant technology set: Go + TypeScript + backend stacks and Kubernetes",
+        "Full-stack background enabling effective backend/frontend integration"
+      ],
+      "concerns": [
+        "Very few verifiable technical metrics or quantified impact in listed experience",
+        "No visible public contributions (GitHub/OSS) or clear evidence of production-scale system ownership"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "Cameron Lenartowich",
+      "linkedin_url": "https://www.linkedin.com/in/cameron-lenartowich-developer",
+      "headline": "Software Engineer",
+      "current_role": "Unknown at Tokio Marine HCC",
+      "location": "Plano, Texas, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase Asset Management",
+      "experience_history": [
+        "Unknown @ Tokio Marine HCC",
+        "Unknown @ Coinbase Asset Management",
+        "Unknown @ NFT Project Consulting",
+        "Unknown @ Hilton",
+        "Unknown @ Brookfield Septic Service"
+      ],
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 44.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 28,
+          "weighted": 7.0
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 30,
+          "weighted": 1.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Cameron is a capable generalist with full-stack and blockchain/DeFi experience and employment history that includes recognized companies. However, there is little evidence of Go experience, production-scale backend ownership, or verifiable code contributions, which limits suitability for a Go-focused, production-grade backend engineer role without a technical screen.",
+      "strengths": [
+        "Broad full-stack experience including backend APIs (.NET/Node) and frontend frameworks (React, Angular/Svelte).",
+        "Hands-on blockchain/DeFi experience and involvement in a startup acquired by Coinbase.",
+        "Employment at recognized organizations (Hilton, Coinbase-related project, Tokio Marine HCC) indicating exposure to established engineering environments."
+      ],
+      "concerns": [
+        "No explicit Golang experience listed, which is a core requirement for this role.",
+        "Lack of verifiable technical metrics, production impact, and public code/OSS contributions to assess code quality and scale experience.",
+        "Relatively short tenures and unspecified seniority/titles make senior backend ownership unclear."
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "Mehul Rastogi",
+      "linkedin_url": "https://www.linkedin.com/in/mehul-rastogi-2002",
+      "headline": "Engineering @ AngelList \u2022 Prev ML @ Georgia Tech, Eng @ Coinbase, Mercury",
+      "current_role": "Unknown at AngelList",
+      "location": "San Francisco, California, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ AngelList",
+        "Unknown @ Comma Capital",
+        "Unknown @ Coinbase",
+        "Unknown @ On Deck",
+        "Unknown @ Mercury",
+        "Unknown @ Kleiner Perkins",
+        "Unknown @ Avenue",
+        "Unknown @ Capercast",
+        "Unknown @ NCR Corporation",
+        "Unknown @ Untapped Ventures"
+      ],
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 41.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 20,
+          "weighted": 5.0
+        },
+        "Code & Contribution Quality": {
+          "score": 25,
+          "weighted": 3.8
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Mehul shows strong domain fit for fintech/crypto backend work and solid formal education (MS/BS Georgia Tech). However, short tenures and a lack of verifiable technical metrics or public code make it hard to fully validate production-grade backend experience for a senior backend Go role.",
+      "strengths": [
+        "Experience at reputable fintech/crypto companies (Coinbase, Mercury, AngelList) giving strong domain familiarity",
+        "Explicit Golang and database-related skills listed (PostgreSQL, SQL) and breadth across backend/ML tech stacks",
+        "Strong formal education (BS + MS in CS from Georgia Tech)"
+      ],
+      "concerns": [
+        "Multiple short-duration roles and limited tenure stability raise questions about depth of ownership and long-lived system experience",
+        "No verifiable technical metrics or public code/OSS contributions provided to assess code quality, scalability work, or specific system-level impact"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "Roman Dvoskin",
+      "linkedin_url": "https://www.linkedin.com/in/romandvoskin",
+      "headline": "Experienced Backend Software Engineer",
+      "current_role": "Unknown at OnePay",
+      "location": "Boston, Massachusetts, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Circle",
+      "experience_history": [
+        "Unknown @ OnePay",
+        "Unknown @ MyPrize",
+        "Unknown @ Linus Health",
+        "Unknown @ RECUR",
+        "Unknown @ Circle",
+        "Unknown @ Poloniex",
+        "Unknown @ Circle",
+        "Unknown @ Eze Software Group",
+        "Unknown @ Eze Software Group",
+        "Unknown @ GMO",
+        "Unknown @ GMO",
+        "Unknown @ Macgregor (acquired by ITG)",
+        "Unknown @ Fidelity Investments"
+      ],
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 40.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 24,
+          "weighted": 6.0
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 75,
+          "weighted": 3.8
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": "Headline is concise ('Experienced Backend Software Engineer') and job descriptions are brief rather than marketing copy."
+        }
+      },
+      "summary": "Roman is a backend-focused engineer with relevant Go and TypeScript experience and an MS in Computer Science; he has worked across fintech, health, gaming and web3 including a tenure at Circle. He is a reasonable fit technically for a backend engineer role but lacks publicly verifiable metrics, long tenures, and visible OSS contributions to demonstrate seniority and impact.",
+      "strengths": [
+        "Practical backend tech stack experience including Go, TypeScript, Docker, AWS, Redis, DynamoDB and PostgreSQL",
+        "Domain exposure in fintech (Circle), health tech, gaming and web3 which maps to high-performance and regulated environments",
+        "Master\u2019s degree in Computer Science supporting solid theoretical foundation"
+      ],
+      "concerns": [
+        "Short tenures across multiple recent roles make it hard to assess sustained ownership and seniority",
+        "Lack of quantitative, falsifiable accomplishments and absence of public code/OSS contributions limits assessment of code quality and impact"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "Angely Rodriguez",
+      "linkedin_url": "https://www.linkedin.com/in/ang-rod",
+      "headline": "Software Engineer",
+      "current_role": "Unknown at DRUM Associates",
+      "location": "Bronx, New York, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ DRUM Associates",
+        "Unknown @ Coinbase",
+        "Unknown @ Coinbase",
+        "Unknown @ Hack Reactor",
+        "Unknown @ Albert Einstein College of Medicine"
+      ],
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 40.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 28,
+          "weighted": 7.0
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 30,
+          "weighted": 1.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Angely is a capable full\u2011stack engineer with relevant TypeScript and some Go REST experience and strong product-facing work (Coinbase). However, there is limited verifiable evidence of production-grade Go systems, microservices, containerization, or observability expertise required for a senior backend engineering role.",
+      "strengths": [
+        "Professional experience at Coinbase and other legitimate organizations (good product/crypto exposure).",
+        "Practical full\u2011stack skillset: TypeScript/React front-end integration plus backend experience (Node, Go REST, SQL/NoSQL).",
+        "Familiarity with testing tools and some deployment/monitoring tooling (AWS EC2, Heroku, Datadog) useful for integrated engineering work."
+      ],
+      "concerns": [
+        "Lack of specific, quantifiable technical metrics or concrete examples demonstrating scalable Go back-end systems or performance impact.",
+        "No public code/OSS contributions or clear evidence of experience with gRPC, Kubernetes, container orchestration, or production microservices."
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "Luke Son",
+      "linkedin_url": "https://www.linkedin.com/in/luke-son",
+      "headline": "Software Engineer @ Roblox",
+      "current_role": "Unknown at Roblox",
+      "location": "San Mateo, California, United States",
+      "years_of_experience": null,
+      "grad_year": null,
+      "matched_company_filter": "Coinbase",
+      "experience_history": [
+        "Unknown @ Roblox",
+        "Unknown @ Roblox",
+        "Unknown @ Coinbase",
+        "Unknown @ Tesla",
+        "Unknown @ Arcurve Inc.",
+        "Unknown @ KnowHow"
+      ],
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 37.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 12,
+          "weighted": 3.6
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 20,
+          "weighted": 5.0
+        },
+        "Code & Contribution Quality": {
+          "score": 15,
+          "weighted": 2.2
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Candidate shows relevant technical skills (Golang, TypeScript, cloud tooling) and has worked at tier-one employers, which is promising for a backend engineering role. However, the profile lacks verifiable technical metrics, sustained tenures, and public code evidence\u2014additional interview probing and code/sample review are recommended before advancing.",
+      "strengths": [
+        "Relevant tech stack listed (Golang, TypeScript, AWS, PostgreSQL) matching core backend requirements",
+        "Experience at reputable, high-rigor employers (Roblox, Coinbase, Tesla) indicating exposure to large systems",
+        "Formal Software Engineering degree"
+      ],
+      "concerns": [
+        "Very limited verifiable technical metrics or detailed accomplishments in experience entries",
+        "Short, multiple short-term roles and no public code/OSS portfolio to assess code quality"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer (High-Performance Real-Time Dashboards)",
+    "generated_at": "2026-01-26T23:43:40.117280",
+    "total_evaluated": 1,
+    "solid_count": 0,
+    "mid_count": 0,
+    "hard_pass_count": 1
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Brandon Robinson",
+      "linkedin_url": "https://www.linkedin.com/in/robinsonbrandon",
+      "headline": "Impact-Driven Front-End Engineer | Expert in React.js, JavaScript & TypeScript | Crafting Scalable, User-Centric Solutions Across Diverse Tech Domains",
+      "current_role": "Unknown at Freelance (Self employed)",
+      "location": "New York, New York, United States",
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 31.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 50,
+          "weighted": 15.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 37,
+          "weighted": 9.2
+        },
+        "Code & Contribution Quality": {
+          "score": 45,
+          "weighted": 6.8
+        },
+        "Educational Foundation": {
+          "score": 65,
+          "weighted": 3.2
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "DEDUCT_POINTS",
+          "reason": "Headline uses promotional language (e.g., 'Impact-Driven', 'Expert') and lists multiple tech buzzwords; while not disqualifying, it is a mild red flag for marketing-style phrasing versus concrete accomplishments."
+        }
+      },
+      "summary": "Brandon is a capable frontend engineer with solid React/TypeScript experience and production exposure at recognizable organizations, but he lacks evidence of the specific high-performance, real-time streaming, and trading/DeFi domain expertise required for this role. He would be a better fit for general frontend or mid-level application work rather than a lead role building megabit/sec real-time dashboards.",
+      "strengths": [
+        "Practical React and TypeScript experience with production deployments and testing discipline (Jest coverage claims).",
+        "Experience at reputable organizations (FBI, Availity, Marriott) and demonstrated work on large-scale frontends (Next.js migration, Help System with high traffic).",
+        "Familiarity with modern frontend stack and AWS deployment patterns, and history of shipping client-facing projects and components."
+      ],
+      "concerns": [
+        "No verifiable experience with WebSocket systems at scale, replay/offsets, permessage-deflate, or high-throughput streaming architectures.",
+        "Lacks demonstrated expertise in performance profiling for high-frequency updates (Chrome flame charts, React Profiler), Web Workers/SharedArrayBuffer, Canvas-based visualization, or serialization formats like MessagePack/Protobuf.",
+        "No domain experience in trading, market-making, DeFi, or building production real-time dashboards handling megabits/sec of compressed data; limited public code/repo evidence to assess implementation quality."
+      ]
+    }
+  ]
+}

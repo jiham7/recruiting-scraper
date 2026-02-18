@@ -26,7 +26,7 @@ class AIConfig:
     """Configuration for AI-powered evaluation."""
     openai_api_key: str = field(default_factory=lambda: os.getenv("OPENAI_API_KEY", ""))
     anthropic_api_key: str = field(default_factory=lambda: os.getenv("ANTHROPIC_API_KEY", ""))
-    model: str = "gpt-4o"  # Default model for evaluation
+    model: str = "gpt-5-mini"  # Default model for evaluation
     temperature: float = 0.1  # Low temperature for consistent scoring
 
 

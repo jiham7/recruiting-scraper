@@ -1,0 +1,1650 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer",
+    "generated_at": "2026-01-22T00:39:40.874531",
+    "total_evaluated": 25,
+    "solid_count": 0,
+    "mid_count": 8,
+    "hard_pass_count": 17
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "George Clement",
+      "linkedin_url": "https://www.linkedin.com/in/george-clement",
+      "headline": "Software Engineering Professional, Observability, Testability, Modeling, Automation & Verification",
+      "current_role": "Unknown at Autonomic Soft",
+      "location": "Bothell, Washington, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 71.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 65,
+          "weighted": 19.5
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "George Clement has a strong background in software engineering and leadership, with experience at top-tier companies. However, his specific skills and experience related to frontend technologies and real-time data visualization are not evident, which may limit his fit for this role.",
+      "strengths": [
+        "Leadership experience",
+        "Strong technical background",
+        "Experience with large-scale systems"
+      ],
+      "concerns": [
+        "Lack of specific frontend skills",
+        "No evidence of real-time dashboard experience"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Christine Straub",
+      "linkedin_url": "https://www.linkedin.com/in/straubchristine",
+      "headline": "AI & Machine Learning Specialist | Generative AI | Building Reliable AI Systems",
+      "current_role": "Unknown at Medici Land Governance Inc.",
+      "location": "Los Angeles Metropolitan Area",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 67.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 75,
+          "weighted": 22.5
+        },
+        "Employer Entity Verification": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 80,
+          "weighted": 12.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Christine Straub is a highly skilled AI/ML engineer with a strong background in building scalable machine learning systems. However, her experience does not align closely with the specific frontend engineering requirements of this role.",
+      "strengths": [
+        "Strong AI/ML expertise",
+        "Significant open-source contributions",
+        "Experience with scalable systems"
+      ],
+      "concerns": [
+        "Lack of frontend engineering experience",
+        "No direct experience with required technologies like React or WebSocket"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Joseph de Almeida",
+      "linkedin_url": "https://www.linkedin.com/in/joseph-de-almeida-73424815",
+      "headline": "Senior Project Engineer - McDermott International Inc.",
+      "current_role": "Unknown at McDermott International, Ltd",
+      "location": "Houston, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 62.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 76,
+          "weighted": 19.0
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Joseph de Almeida has a strong background in project engineering within the oil and gas industry but lacks the specific technical skills and experience required for a frontend engineering role focused on real-time data visualization and high-performance web applications.",
+      "strengths": [
+        "Strong project management skills",
+        "Experience with large-scale engineering projects",
+        "Proven track record in efficiency improvements"
+      ],
+      "concerns": [
+        "Lacks relevant software engineering skills",
+        "No experience with frontend technologies",
+        "No evidence of coding or software development experience"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Mani T",
+      "linkedin_url": "https://www.linkedin.com/in/mani-t9848",
+      "headline": "Senior Java Full Stack Developer | AI \u2022 langchain \u2022 Spring Boot \u2022 Angular/React \u2022 AWS & Terraform \u2022 Microservices . SQL | GC Holder | Open to C2C, 1099, W2, Full Time positions",
+      "current_role": "Unknown at Fannie Mae",
+      "location": "Charlotte, North Carolina, United States",
+      "is_open_to_work": true,
+      "classification": "MID",
+      "final_score": 61.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 45,
+          "weighted": 13.5
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Mani T has a strong background in full-stack development with experience in reputable companies. However, their experience does not align closely with the specific requirements of the Frontend Engineer role, particularly in areas like real-time data visualization and high-frequency updates.",
+      "strengths": [
+        "Strong full-stack development experience",
+        "Experience with reputable companies",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of specific experience with required frontend technologies",
+        "No evidence of real-time data visualization expertise",
+        "Limited domain experience in trading or DeFi"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Michael Livshutz",
+      "linkedin_url": "https://www.linkedin.com/in/michaellivshutz",
+      "headline": "Data Engineer | Data Quality Analyst | Data Governance Analyst | Databricks Data Engineer Professional 2x Certified - 2025, 2023",
+      "current_role": "Unknown at Clarvos",
+      "location": "Deerfield, Illinois, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 53.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 41,
+          "weighted": 12.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Michael Livshutz has a strong background in data engineering but lacks the specific frontend skills and experience required for the Frontend Engineer role. His experience with data pipelines and metrics is valuable but not directly applicable to the real-time dashboard and high-performance requirements of this position.",
+      "strengths": [
+        "Strong data engineering background",
+        "Experience with large-scale data ingestion",
+        "Stable career tenure"
+      ],
+      "concerns": [
+        "Lacks frontend engineering experience",
+        "No evidence of relevant domain experience",
+        "No verifiable code contributions"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Nolan Joyce",
+      "linkedin_url": "https://www.linkedin.com/in/nolanjoyce",
+      "headline": "Solutions Engineer @ Kore.ai",
+      "current_role": "Unknown at Kore.ai",
+      "location": "Austin, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 53.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Nolan Joyce has a strong background in sales engineering with experience in fintech solutions, but lacks direct experience in frontend engineering and the specific technical skills required for this role. His career trajectory shows a focus on sales and solutions engineering rather than technical development.",
+      "strengths": [
+        "Strong sales and client acquisition skills",
+        "Experience in fintech solutions",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of frontend engineering experience",
+        "No evidence of relevant technical skills",
+        "Short tenures in technical roles"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Lin Ma",
+      "linkedin_url": "https://www.linkedin.com/in/lin-ma-b782909",
+      "headline": "Staff Software Engineer and Machine Learning Scientist at Google",
+      "current_role": "Unknown at Google",
+      "location": "Mountain View, California, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 53.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 100,
+          "weighted": 25.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 76,
+          "weighted": 19.0
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Lin Ma has a strong background with top-tier tech companies but lacks specific experience and skills required for the Frontend Engineer role focused on real-time data visualization and performance optimization.",
+      "strengths": [
+        "Experience at top-tier tech companies",
+        "Strong career progression",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of specific technical metrics and achievements",
+        "No evidence of relevant domain experience",
+        "Missing key skills required for the role"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Sinnasamy Naidu",
+      "linkedin_url": "https://www.linkedin.com/in/sinnasamy-naidu-21454038",
+      "headline": "Advanced Process Control Engineer at Sasol",
+      "current_role": "Unknown at Sasol",
+      "location": "Westlake, Louisiana, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 52.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 86,
+          "weighted": 4.3
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Sinnasamy Naidu has a strong background in process control engineering but lacks the specific frontend engineering skills and experience required for this role. His expertise is more aligned with chemical engineering rather than software development.",
+      "strengths": [
+        "Strong educational background",
+        "Extensive experience in process control",
+        "Long tenure at reputable companies"
+      ],
+      "concerns": [
+        "Lack of relevant frontend engineering skills",
+        "No experience with real-time dashboards or web technologies",
+        "No evidence of software development contributions"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Karthick Murukesan Ph.D.",
+      "linkedin_url": "https://www.linkedin.com/in/karthick-murukesan",
+      "headline": "University of Cambridge - Ph.D. I TSMC,Taiwan I IIT-B",
+      "current_role": "Unknown at Power Integrations",
+      "location": "San Jose, California, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 49.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 86,
+          "weighted": 4.3
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Karthick Murukesan has a strong background in semiconductor technology but lacks the specific frontend engineering skills and experience required for this role. His educational background is impressive, but it does not align with the job requirements.",
+      "strengths": [
+        "Strong educational background",
+        "Experience with reputable companies",
+        "Specialization in semiconductor technology"
+      ],
+      "concerns": [
+        "Lack of relevant frontend skills",
+        "No experience with real-time dashboards or trading systems"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Ricardo Torres",
+      "linkedin_url": "https://www.linkedin.com/in/ricardo-torres-96075471",
+      "headline": "Technical Leader",
+      "current_role": "Unknown at Veeam Software",
+      "location": "Colorado Springs, Colorado, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 47.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 52,
+          "weighted": 13.0
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Ricardo Torres has a solid background in software engineering with experience at reputable companies. However, the lack of specific technical metrics and relevant domain experience in real-time dashboards or trading systems may limit his fit for this role.",
+      "strengths": [
+        "Experience at reputable companies",
+        "Solid educational foundation",
+        "Leadership experience"
+      ],
+      "concerns": [
+        "Lack of specific technical metrics",
+        "No evidence of relevant domain experience",
+        "Short tenures in recent roles"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "W Vincent Wang",
+      "linkedin_url": "https://www.linkedin.com/in/w-vincent-wang-a0a39118",
+      "headline": "Sr Quality Director/Dept. & Global Quality Manager 20s\tYears",
+      "current_role": "Unknown at Johnson and Johnson",
+      "location": "Attleboro, Massachusetts, United States",
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 43.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 86,
+          "weighted": 4.3
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in quality management and a solid educational foundation, but lacks the technical skills and experience required for a frontend engineering role focused on real-time data visualization and high-performance web applications.",
+      "strengths": [
+        "Strong background in quality management",
+        "Experience with large, reputable companies",
+        "Solid educational foundation"
+      ],
+      "concerns": [
+        "Lack of relevant technical skills",
+        "No experience in software development or frontend engineering",
+        "No evidence of coding or technical contributions"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Piyush Patil",
+      "linkedin_url": "https://www.linkedin.com/in/piyushpatilnyc",
+      "headline": "Senior Cloud Solution Architect (Forward Deployed Engineer) || AWS || GCP || AZURE || Infrastructure Modernization || Infrastructure Migration || AI & ML Specialist || Finops",
+      "current_role": "Unknown at DoiT International",
+      "location": "New York, New York, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 43.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 52,
+          "weighted": 13.0
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Piyush Patil has a strong background in cloud architecture and infrastructure modernization but lacks the specific frontend engineering skills and experience required for this role. The candidate's experience does not align with the real-time data visualization and high-performance frontend development needed.",
+      "strengths": [
+        "Strong cloud architecture experience",
+        "Solid educational background",
+        "Experience with infrastructure modernization"
+      ],
+      "concerns": [
+        "Lack of frontend engineering skills",
+        "No evidence of experience with required technologies",
+        "Limited domain experience in real-time data visualization"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Santosh Kaveti",
+      "linkedin_url": "https://www.linkedin.com/in/santosh-kaveti-1922179b",
+      "headline": "Sr. Architect Cloud Engineer / DevSecOps/ AWS DevOps Engineer / Openshift / Kubernetes/  SUSE/ Linux System Administrator/MLOPS/| Docker | Ansible | ELK | Prometheus | Dynatrace | Argo CD | Jenkins | Python",
+      "current_role": "Unknown at U.S. Office of Personnel Management (OPM)",
+      "location": "Madison, Wisconsin, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 42.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Santosh Kaveti has a strong background in cloud and DevOps engineering but lacks the specific frontend skills and experience required for the Frontend Engineer role. His experience does not align with the real-time data visualization and performance optimization tasks needed for this position.",
+      "strengths": [
+        "Strong cloud and DevOps background",
+        "Experience with reputable organizations",
+        "Solid educational foundation"
+      ],
+      "concerns": [
+        "Lack of frontend development experience",
+        "No evidence of real-time data visualization work"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Jimmy Tran",
+      "linkedin_url": "https://www.linkedin.com/in/jimmy-tran-a7b4067",
+      "headline": "Sr. PKI/DevSecOps/Principal Infrastructure Security Engineer/Sr. Security Architect Cloud/IAM Team lead/Cyber Security Architect.",
+      "current_role": "Unknown at CEVA Logistic",
+      "location": "Houston, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 40.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Jimmy Tran's extensive experience in security and cloud architecture does not align with the specific requirements of a Frontend Engineer role focused on real-time data visualization and performance optimization. His skills and experience are not relevant to the technologies and domain expertise required for this position.",
+      "strengths": [
+        "Long tenure in roles",
+        "Solid educational background",
+        "Experience with large, reputable companies"
+      ],
+      "concerns": [
+        "Lack of relevant frontend engineering skills",
+        "No experience with real-time data visualization",
+        "No evidence of technical contributions in the required domain"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "John Thompson, CISSP",
+      "linkedin_url": "https://www.linkedin.com/in/john-thompson-cissp-1bb5a1a",
+      "headline": "Lead Network Engineer at Leidos",
+      "current_role": "Unknown at Leidos",
+      "location": "San Antonio, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 38.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "John Thompson does not appear to be a fit for the Frontend Engineer role due to a lack of relevant technical skills and experience in the required technologies and domain. His background is more aligned with network engineering and security rather than frontend development and real-time data visualization.",
+      "strengths": [
+        "Stable tenure at reputable companies",
+        "Experience in network engineering and security"
+      ],
+      "concerns": [
+        "Lack of relevant frontend development skills",
+        "No evidence of experience with real-time data visualization or trading systems"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "Nicholas Tonascia Stanley",
+      "linkedin_url": "https://www.linkedin.com/in/nicholas-tonascia-stanley-a5390726",
+      "headline": "Senior Integration Engineer | Emerging Systems, Platforms, and Intelligent Technologies",
+      "current_role": "Unknown at Luminar Technologies",
+      "location": "San Francisco, California, United States",
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 38.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Nicholas Stanley lacks the specific technical skills and experience required for the Frontend Engineer role. His background in mapping and autonomous systems does not align with the real-time dashboard and financial data visualization focus of the position.",
+      "strengths": [
+        "Experience in mapping and autonomous systems",
+        "Leadership in large-scale projects"
+      ],
+      "concerns": [
+        "Lack of relevant technical skills",
+        "No evidence of frontend development experience"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "Ted Herrera",
+      "linkedin_url": "https://www.linkedin.com/in/tedherrera",
+      "headline": "Senior Process/Equipment Engineer",
+      "current_role": "Unknown at ASM",
+      "location": "Cedar Park, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 35.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 43,
+          "weighted": 10.8
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 30,
+          "weighted": 1.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Ted Herrera does not fit the requirements for the Frontend Engineer role as his experience and skills are focused on process and equipment engineering rather than software development. He lacks the necessary technical skills and domain experience for this position.",
+      "strengths": [
+        "Stable career tenure",
+        "Experience with process improvement",
+        "Worked at recognized companies"
+      ],
+      "concerns": [
+        "Lacks relevant software development skills",
+        "No experience with required technologies",
+        "Unrelated educational background"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "Makua Mbaegbu",
+      "linkedin_url": "https://www.linkedin.com/in/makua-mbaegbu-ba2a8bb4",
+      "headline": "Water,Food,Energy Sustainability",
+      "current_role": "Unknown at Bechtel Corporation",
+      "location": "Houston, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 34.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 20,
+          "weighted": 5.0
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Makua Mbaegbu does not have the technical skills or experience required for the Frontend Engineer role. Their background is in sustainability and engineering, with no evidence of experience in software development or the specific technologies needed for this position.",
+      "strengths": [
+        "Strong educational background",
+        "Experience in project management",
+        "Reputable employer"
+      ],
+      "concerns": [
+        "Lack of relevant technical skills",
+        "No experience in software development",
+        "No evidence of work with required technologies"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "Charlie Stack",
+      "linkedin_url": "https://www.linkedin.com/in/charliestack",
+      "headline": "Servant Leader Engineering & Capital Projects Professional |22+ Yrs in Energy, Chemical & Manufacturing |Site Ops & Asset Performance \ud83c\udfed |CAPEX & P&L Leadership |DCS/PLC, SAP  S/4HANA,AI/ROBOTICS, CMMS \u2699\ufe0f |PSM, EH&S, TPM",
+      "current_role": "Unknown at Integra",
+      "location": "Houston, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 29.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 30,
+          "weighted": 7.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 70,
+          "weighted": 3.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Charlie Stack's extensive experience in engineering and project management does not align with the technical requirements of a Frontend Engineer role. The lack of relevant skills and domain experience in frontend technologies and real-time data visualization is a significant gap.",
+      "strengths": [
+        "Strong leadership and project management skills",
+        "Extensive experience in engineering sectors",
+        "Solid educational background in engineering"
+      ],
+      "concerns": [
+        "Lack of frontend development experience",
+        "No evidence of skills in required technologies like React and TypeScript",
+        "No relevant domain experience in real-time data visualization or trading platforms"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "Jeff Hicks",
+      "linkedin_url": "https://www.linkedin.com/in/jeff-hicks-409a1a20",
+      "headline": "Automation Solutions Provider at ifm efector, Inc.",
+      "current_role": "Unknown at ifm efector, Inc.",
+      "location": "Riverside, California, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 22.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Employer Entity Verification": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 30,
+          "weighted": 7.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Jeff Hicks does not appear to be a fit for the Frontend Engineer role due to a lack of relevant skills and experience in software development, particularly in the areas required for this position.",
+      "strengths": [
+        "Stable tenure at current employer",
+        "Technical education in engineering"
+      ],
+      "concerns": [
+        "Lack of relevant software development skills",
+        "No experience with real-time dashboards or trading systems"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "Jeff Mangum",
+      "linkedin_url": "https://www.linkedin.com/in/jeff-mangum-128bb87",
+      "headline": "Sr. Process Control Engineer",
+      "current_role": "Unknown at Delek US Holdings, Inc.",
+      "location": "El Dorado, Arkansas, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 21.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Employer Entity Verification": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 26,
+          "weighted": 6.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Jeff Mangum does not appear to be a fit for the Frontend Engineer role due to a lack of relevant technical skills, domain experience, and problem-solving experience in the required areas.",
+      "strengths": [
+        "Experience with established companies",
+        "Solid educational foundation"
+      ],
+      "concerns": [
+        "Lack of relevant technical skills",
+        "No evidence of domain experience",
+        "Short tenures and lack of progression in relevant fields"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "Michael O'Boyle",
+      "linkedin_url": "https://www.linkedin.com/in/michaeloboyle",
+      "headline": "\u267e\ufe0f Agentic Engineer | Advisor | Fractional CTO",
+      "current_role": "Unknown at Intelligensi.ai",
+      "location": "Greater Scranton Area",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 16.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 37,
+          "weighted": 9.2
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 30,
+          "weighted": 1.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "FLAG_CRITICAL",
+          "reason": "CTO/VP title at unverifiable entities with potential shell characteristics."
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Michael O'Boyle lacks the specific technical skills and verifiable experience required for the Frontend Engineer role. The candidate's background does not align with the high-performance, real-time data visualization needs of the position.",
+      "strengths": [
+        "Strategic advisory experience",
+        "Broad technical knowledge"
+      ],
+      "concerns": [
+        "Lack of verifiable technical output",
+        "Unrelated educational background",
+        "Unverifiable employer entities"
+      ]
+    },
+    {
+      "rank": 23,
+      "name": "Chris Wheeler, P.E.",
+      "linkedin_url": "https://www.linkedin.com/in/chriswheelereng",
+      "headline": "Mechanical Engineer - Machinery Builder - Automation/Robotics/Manufacturing, Nuclear/Hazardous Material",
+      "current_role": "Unknown at Sprag",
+      "location": "Stockton, California, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 14.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 35,
+          "weighted": 8.8
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Chris Wheeler's background in mechanical engineering does not align with the requirements for a frontend engineer role focused on real-time data visualization and web technologies. The candidate lacks experience with the necessary technical skills and domain knowledge.",
+      "strengths": [
+        "Strong mechanical engineering background",
+        "Project management experience",
+        "Long tenure at previous roles"
+      ],
+      "concerns": [
+        "Lack of relevant software engineering skills",
+        "No experience with required technologies",
+        "No evidence of domain experience in fintech or real-time data visualization"
+      ]
+    },
+    {
+      "rank": 24,
+      "name": "James Cuffe",
+      "linkedin_url": "https://www.linkedin.com/in/jamescuffe",
+      "headline": "Entrepreneur | CEO at Proselyte Holdings ",
+      "current_role": "Unknown at Proselyte Holdings",
+      "location": "Henderson, Nevada, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 9.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 20,
+          "weighted": 5.0
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 31,
+          "weighted": 1.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "FLAG_CRITICAL",
+          "reason": "The candidate holds a CEO title at a company with unverifiable claims and no clear engineering focus."
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "James Cuffe does not fit the role of Frontend Engineer due to a lack of relevant technical skills, domain experience, and problem-solving capabilities in the required areas. His background is more aligned with entrepreneurship and management rather than technical engineering.",
+      "strengths": [
+        "Entrepreneurial experience",
+        "Long tenure in roles",
+        "Management and strategic planning"
+      ],
+      "concerns": [
+        "Lack of technical skills in frontend engineering",
+        "No verifiable engineering-focused experience",
+        "No evidence of code contributions or technical projects"
+      ]
+    },
+    {
+      "rank": 25,
+      "name": "Ali M.",
+      "linkedin_url": "https://www.linkedin.com/in/ali-m-38848236",
+      "headline": "Civil Engineer, with PE in NY and TX ",
+      "current_role": "Unknown at Olsson",
+      "location": "Plano, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 2.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Employer Entity Verification": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate does not fit the Frontend Engineer role as their experience and skills are entirely in civil engineering, with no relevant software development experience or technical skills required for the position.",
+      "strengths": [
+        "Strong background in civil engineering",
+        "Experience with infrastructure projects",
+        "Master's degree in Civil Engineering"
+      ],
+      "concerns": [
+        "No software development experience",
+        "Lack of relevant technical skills",
+        "No experience with real-time data or dashboards"
+      ]
+    }
+  ]
+}

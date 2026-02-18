@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer",
+    "generated_at": "2026-01-23T00:33:10.794325",
+    "total_evaluated": 2,
+    "solid_count": 0,
+    "mid_count": 0,
+    "hard_pass_count": 2
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Teja M.",
+      "linkedin_url": "https://www.linkedin.com/in/tejaai",
+      "headline": "AI/ML,Deep Learning, Computer Vision, Transformers, NLP, RAG, GenAI,  AI Agents, Agentic AI, Ui developer( React JS/TS, Node)",
+      "current_role": "Unknown at UnitedHealth Group",
+      "location": "Austin, Texas, United States",
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 38.1,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 41,
+          "weighted": 12.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "DEDUCT_POINTS",
+          "reason": "The headline is filled with buzzwords and lacks a concise title."
+        }
+      },
+      "summary": "Teja M. has a strong educational background and experience with reputable companies, but lacks specific experience in real-time dashboards and DeFi protocols. The candidate's skills in React and TypeScript are relevant, but there is limited evidence of domain experience in crypto or fintech.",
+      "strengths": [
+        "Strong educational background",
+        "Experience with reputable companies",
+        "Proficiency in React and TypeScript"
+      ],
+      "concerns": [
+        "Lack of domain experience in crypto/fintech",
+        "No evidence of real-time dashboard experience",
+        "Profile overselling with buzzwords"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Anthony  Sagow",
+      "linkedin_url": "https://www.linkedin.com/in/anthony-sagow-006248249",
+      "headline": "React Native Developer at PocketTunerApp",
+      "current_role": "Unknown at PocketTuner",
+      "location": "Lehigh Acres, Florida, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 7.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 13,
+          "weighted": 3.2
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 31,
+          "weighted": 1.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Anthony Sagow does not fit the requirements for the Frontend Engineer role. He lacks the necessary technical skills, domain experience, and problem-solving capabilities relevant to the job description.",
+      "strengths": [
+        "Experience with TypeScript",
+        "Experience with mobile app development"
+      ],
+      "concerns": [
+        "Lack of relevant technical skills",
+        "No experience with real-time dashboards or DeFi",
+        "No verifiable technical output or code quality"
+      ]
+    }
+  ]
+}

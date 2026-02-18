@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer",
+    "generated_at": "2026-01-23T00:22:06.427703",
+    "total_evaluated": 4,
+    "solid_count": 0,
+    "mid_count": 1,
+    "hard_pass_count": 3
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Anirudh Gottiparthy",
+      "linkedin_url": "https://www.linkedin.com/in/anirudhgottiparthy",
+      "headline": "Senior Data Engineer at Capital One",
+      "current_role": "Unknown at Capital One",
+      "location": "New York City Metropolitan Area",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 50.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Anirudh Gottiparthy has a strong background in data engineering within reputable financial institutions but lacks specific experience in frontend technologies and real-time dashboard development required for this role.",
+      "strengths": [
+        "Experience with financial data systems",
+        "Worked at reputable companies",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of frontend technology experience",
+        "No verifiable code contributions",
+        "Limited metrics in experience descriptions"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Somasekhar A.",
+      "linkedin_url": "https://www.linkedin.com/in/somasekhar-a-48b997228",
+      "headline": "Building AI Infra at TestMu AI",
+      "current_role": "Unknown at TestMu AI",
+      "location": "San Francisco Bay Area",
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 45.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in infrastructure automation but lacks the specific frontend skills and experience required for the Frontend Engineer role. Their experience does not align with the real-time data visualization and trading domain expertise needed.",
+      "strengths": [
+        "Infrastructure automation",
+        "Cloud and on-premises deployment",
+        "CI/CD pipeline development"
+      ],
+      "concerns": [
+        "Lack of frontend development experience",
+        "No evidence of real-time data handling",
+        "Limited domain experience in trading or DeFi"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Anlu Xing",
+      "linkedin_url": "https://www.linkedin.com/in/anlu-xing-067477a4",
+      "headline": "Meta Superintelligence Lab, Llama Research, AI Research Scientist/Machine Learning Engineer Tech Lead at at Meta Superintelligence",
+      "current_role": "Unknown at Meta",
+      "location": "San Francisco Bay Area",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 31.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "DEDUCT_POINTS",
+          "reason": "The headline is verbose and includes multiple roles and buzzwords without specific accomplishments."
+        }
+      },
+      "summary": "Anlu Xing has a strong background in AI/ML but lacks the specific frontend engineering skills and experience required for this role. The candidate's experience does not align with the real-time dashboard and trading domain focus of the position.",
+      "strengths": [
+        "Experience at top-tier tech companies",
+        "Strong AI/ML background",
+        "Stable career trajectory"
+      ],
+      "concerns": [
+        "Lack of frontend engineering skills",
+        "No evidence of relevant domain experience",
+        "Profile overselling with vague descriptions"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Akshay Ramani, PE",
+      "linkedin_url": "https://www.linkedin.com/in/akshayramani523",
+      "headline": "Lead Mechanical Engineer @Hydronic Shell Technologies",
+      "current_role": "Unknown at Hydronic Shell Technologies",
+      "location": "New York, New York, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 11.6,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 20,
+          "weighted": 5.0
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Akshay Ramani's background in mechanical engineering does not align with the requirements for a Frontend Engineer role focused on real-time dashboards and financial data visualization. The candidate lacks relevant technical skills and domain experience.",
+      "strengths": [
+        "Stable career tenure",
+        "Advanced degree from a reputable institution"
+      ],
+      "concerns": [
+        "Lack of relevant technical skills",
+        "No experience in software engineering",
+        "No evidence of domain expertise in fintech or real-time systems"
+      ]
+    }
+  ]
+}

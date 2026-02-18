@@ -1,0 +1,223 @@
+{
+  "metadata": {
+    "job_title": "Backend Engineer",
+    "generated_at": "2026-02-09T22:31:44.640860",
+    "total_evaluated": 3,
+    "solid_count": 0,
+    "mid_count": 0,
+    "hard_pass_count": 3
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Martin O.",
+      "linkedin_url": "https://www.linkedin.com/in/125638262",
+      "headline": "Senior Enterprise Architect at American Express",
+      "current_role": "Unknown at American Express",
+      "location": "Miami, Florida, United States",
+      "years_of_experience": null,
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 47.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 15,
+          "weighted": 4.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 15,
+          "weighted": 2.2
+        },
+        "Educational Foundation": {
+          "score": 10,
+          "weighted": 0.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Martin appears to be a strong enterprise backend architect with deep experience in Java-based stacks, messaging, databases, and real-time systems at a major fintech employer; however there is no explicit Golang experience listed nor public code/metrics to verify implementation-level skills. He would be a good candidate for a backend engineering role if Golang proficiency is not mandatory or can be validated in interviews/tests.",
+      "strengths": [
+        "Proven enterprise/fintech environment experience (American Express) working on scalable, fault\u2011tolerant systems",
+        "Broad backend technology surface: TypeScript, Spring, Vert.x, PostgreSQL, Kafka, Redis, WebSocket, Elasticsearch",
+        "Long-tenured roles and a clear specialization in architecture and high-performance systems"
+      ],
+      "concerns": [
+        "No explicit Golang experience listed \u2014 a hard mismatch if Go is required from day one",
+        "Lack of public code samples, OSS contributions, or quantitative metrics to verify hands-on implementation quality and performance impact"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Rahul Mistry",
+      "linkedin_url": "https://www.linkedin.com/in/rahul-mistry-599baa260",
+      "headline": "Math-CS @ UC San Diego | Research Scholar | Prev @ Scripps Research",
+      "current_role": "Unknown at CircuCare INC.",
+      "location": "Fremont, California, United States",
+      "years_of_experience": null,
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 33.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 40,
+          "weighted": 10.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 20,
+          "weighted": 5.0
+        },
+        "Code & Contribution Quality": {
+          "score": 35,
+          "weighted": 5.2
+        },
+        "Educational Foundation": {
+          "score": 75,
+          "weighted": 3.8
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Rahul demonstrates strong academic CS foundations and practical experience building backend services and ML/crypto prototypes, but lacks demonstrable Golang/TypeScript and large\u2011scale production backend experience. He is a promising early\u2011career engineer for startup environments where mentorship and growth are available, but not yet a drop\u2011in senior backend engineer for high\u2011scale Go/TypeScript services.",
+      "strengths": [
+        "Solid CS and ML foundation from UC San Diego with hands\u2011on projects (on\u2011device ML, cryptographic messaging backend).",
+        "Experience building end\u2011to\u2011end systems (Flask backend + React frontend, iOS SwiftUI app) showing full\u2011stack integration capability.",
+        "Familiarity with relevant tooling mentioned in summary (Docker, AWS, SQL, Node/React) and experience in applied research environments."
+      ],
+      "concerns": [
+        "No explicit Golang or TypeScript experience listed, which are core requirements for this role.",
+        "Limited verifiable production metrics, short tenures, and lack of public code/OSS contributions make it hard to assess readiness for high\u2011scale backend responsibilities."
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Mann .",
+      "linkedin_url": "https://www.linkedin.com/in/mann-84b549261",
+      "headline": "Senior Software Developer| | Python | Django| Flask| Fast API |AI/ML| Cloud(AWS, Azure)| Gen AI| React| RAG| LLM | Langchain| Docker| Kafka| Terraform | Kubernetes| Micro services| Airflow | Git |SDLC| CI/CD Agile.",
+      "current_role": "Unknown at Citi",
+      "location": "New York City Metropolitan Area",
+      "years_of_experience": null,
+      "is_open_to_work": true,
+      "classification": "HARD_PASS",
+      "final_score": 16.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 35,
+          "weighted": 10.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 57,
+          "weighted": 14.2
+        },
+        "Code & Contribution Quality": {
+          "score": 15,
+          "weighted": 2.2
+        },
+        "Educational Foundation": {
+          "score": 20,
+          "weighted": 1.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "DEDUCT_POINTS",
+          "reason": "Headline and summary contain a long list of technologies and buzzwords separated by '|' and commas (AI/ML, Gen AI, LangChain, Docker, Kafka, Terraform, Kubernetes, etc.), which reads as broad buzzword-heavy self-promotion rather than concise role/title."
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "DEDUCT_POINTS",
+          "reason": "Headline and summary include many technologies and marketing-style phrasing without proportional quantifiable achievements or public code artifacts."
+        }
+      },
+      "summary": "Strong backend and cloud-native engineer with deep Python, API, data-streaming and fintech experience; likely to pick up TypeScript and backend integration patterns quickly. Missing explicit Golang experience and public code artifacts; would be a good candidate for roles that prioritize Python-based microservices and cloud/ML integration, less ideal if Go is a hard requirement on day one.",
+      "strengths": [
+        "Proven experience building cloud-native, real-time data pipelines and microservices (AWS, Kinesis, Kafka, Terraform).",
+        "Deep specialization in AI/ML and Gen\u2011AI integration, including LLM toolchains relevant to modern backend augmentation.",
+        "Strong fintech domain experience (Citi) and prior exposure to large-scale systems (Netflix, Dell) implying familiarity with production-grade engineering practices."
+      ],
+      "concerns": [
+        "No evidence of Golang experience, which is a required skill for the role.",
+        "Lack of public code/OSS contributions or links makes it difficult to assess coding style and maintainability.",
+        "Resume is buzzword-heavy with few quantifiable outcomes (no latency/throughput/user/financial impact metrics)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1653 @@
+{
+  "metadata": {
+    "job_title": "Frontend Engineer",
+    "generated_at": "2026-01-22T00:03:58.015996",
+    "total_evaluated": 25,
+    "solid_count": 0,
+    "mid_count": 18,
+    "hard_pass_count": 7
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Lei Zhang",
+      "linkedin_url": "https://www.linkedin.com/in/jolayz",
+      "headline": "Principal Engineer | ex-Amazon",
+      "current_role": "Unknown at Coupang",
+      "location": "Seoul, South Korea",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 73.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 65,
+          "weighted": 19.5
+        },
+        "Employer Entity Verification": {
+          "score": 100,
+          "weighted": 25.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 80,
+          "weighted": 20.0
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Lei Zhang is a highly experienced engineer with a strong background in backend and big data solutions. However, his experience does not align closely with the specific frontend and real-time data handling requirements of this role.",
+      "strengths": [
+        "Strong backend and big data experience",
+        "Leadership roles at Amazon",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of specific frontend technology experience",
+        "No verifiable code contributions"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Yuan Tang",
+      "linkedin_url": "https://www.linkedin.com/in/terrytangyuan",
+      "headline": "Senior Principal Software Engineer at Red Hat AI | Open Source Leader | Keynote Speaker | Author | Technical Advisor | We are hiring!",
+      "current_role": "Unknown at Red Hat",
+      "location": "West Lafayette, Indiana, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 72.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 40,
+          "weighted": 12.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 87,
+          "weighted": 21.8
+        },
+        "Code & Contribution Quality": {
+          "score": 81,
+          "weighted": 12.2
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Yuan Tang is a highly experienced software engineer with a strong background in AI and cloud-native technologies. However, there is a lack of specific experience in frontend technologies and real-time dashboard development required for this role.",
+      "strengths": [
+        "Strong open-source leadership",
+        "Solid educational background",
+        "Extensive experience in AI and cloud-native technologies"
+      ],
+      "concerns": [
+        "Lack of specific frontend experience",
+        "No clear metrics related to job requirements"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Bhargav Gandhi",
+      "linkedin_url": "https://www.linkedin.com/in/bhargavgandhi",
+      "headline": "Lead Frontend | Building Fullstack Engineering Solutions | Javascript | AI",
+      "current_role": "Unknown at JPMorganChase",
+      "location": "New York, New York, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 70.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Code & Contribution Quality": {
+          "score": 41,
+          "weighted": 6.1
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Bhargav Gandhi is a strong candidate for the Frontend Engineer role, with relevant experience in React, TypeScript, and performance optimization. His background in fintech and high-traffic applications aligns well with the job requirements.",
+      "strengths": [
+        "Experience with high-traffic applications",
+        "Strong React and TypeScript skills",
+        "Proven leadership in frontend development"
+      ],
+      "concerns": [
+        "Lack of specific metrics on performance improvements",
+        "No verifiable open-source contributions"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "P S Aravind",
+      "linkedin_url": "https://www.linkedin.com/in/ps-aravind",
+      "headline": "\ud83d\ude80 Senior Technical Program Manager (TPM) | Generative AI Leader | Director of GenAI | RAG Systems Architect | AI Consultant @ Toptal | AWS | Meta | Advertising | Mentor",
+      "current_role": "Unknown at Toptal",
+      "location": "Kennett Square, Pennsylvania, United States",
+      "is_open_to_work": true,
+      "classification": "MID",
+      "final_score": 69.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "The candidate has a strong background in AI and program management but lacks specific experience in frontend engineering and the required skills for this role. Their experience with real-time dashboards and DeFi protocols is limited.",
+      "strengths": [
+        "Strong AI and program management experience",
+        "Worked with top-tier companies",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lacks specific frontend engineering skills",
+        "Limited experience with real-time dashboards",
+        "Short tenure in recent roles"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Eric W.",
+      "linkedin_url": "https://www.linkedin.com/in/ericwtech",
+      "headline": "I Build AI Automations & Scalable Systems for Business | Senior Software Engineer (Ex-AWS, Microsoft) | 30k+ YouTube Community",
+      "current_role": "Unknown at Amazon Web Services (AWS)",
+      "location": "Canada",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 66.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Code & Contribution Quality": {
+          "score": 41,
+          "weighted": 6.1
+        },
+        "Educational Foundation": {
+          "score": 0,
+          "weighted": 0.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Eric is a strong candidate for the Frontend Engineer role, with relevant experience in React and TypeScript, and a background in scalable systems. However, his direct experience with real-time dashboards and DeFi protocols is less clear.",
+      "strengths": [
+        "Experience with Tier-1 companies",
+        "Strong technical progression",
+        "Engagement with complex technical topics"
+      ],
+      "concerns": [
+        "Lack of direct evidence of real-time dashboard experience",
+        "No formal education details"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Kailash Kejriwal",
+      "linkedin_url": "https://www.linkedin.com/in/kailash360",
+      "headline": "Software Engineer (Backend) | Java, Spring Boot, Microservices, Kafka | FinTech & Distributed Systems | Serving Notice Period",
+      "current_role": "Unknown at Wells Fargo",
+      "location": "Bengaluru, Karnataka, India",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 66.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 41,
+          "weighted": 6.1
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Kailash Kejriwal has a strong backend engineering background with experience in reputable companies. However, his skills and experience do not fully align with the frontend-focused requirements of the role, particularly in areas like React and WebSocket.",
+      "strengths": [
+        "Strong backend experience",
+        "Worked at reputable companies",
+        "Experience with performance optimization"
+      ],
+      "concerns": [
+        "Limited frontend experience",
+        "Short tenure in roles",
+        "Lack of direct experience with required frontend technologies"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Ioannis Polyzos",
+      "linkedin_url": "https://www.linkedin.com/in/ipolyzos",
+      "headline": "Principal Architect | Cloud & Distributed Systems Expert | AWS, Kubernetes, Microservices, Go, Rust | ex-AWS",
+      "current_role": "Unknown at JPMorganChase",
+      "location": "London, England, United Kingdom",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 64.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 41,
+          "weighted": 12.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Code & Contribution Quality": {
+          "score": 41,
+          "weighted": 6.1
+        },
+        "Educational Foundation": {
+          "score": 86,
+          "weighted": 4.3
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Ioannis Polyzos is a highly experienced cloud architect with a strong background in distributed systems. However, his experience does not align well with the specific frontend technologies and real-time data handling required for this role.",
+      "strengths": [
+        "Strong cloud architecture expertise",
+        "Experience with large-scale systems",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of specific frontend skills",
+        "No evidence of experience with real-time dashboards",
+        "Limited domain experience in crypto or DeFi"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Amit Biswas",
+      "linkedin_url": "https://www.linkedin.com/in/amitsstory",
+      "headline": "Senior Software DevOps Engineer - Mobile Platform/ iOS / AI Copilot \ud83d\udc68\ud83c\udffd\u200d\ud83d\udcbb |  SRE | Swift | Python | Gen AI | Certified AWS DevOps Engineer - Pro | NAU Alumni | Mentor @ UT Austin",
+      "current_role": "Unknown at Medtronic",
+      "location": "New York City Metropolitan Area",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 60.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 41,
+          "weighted": 12.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 41,
+          "weighted": 6.1
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Amit Biswas has a strong background in DevOps and AI/ML, with experience at top-tier companies. However, his skills and experience do not align well with the specific requirements of the frontend engineer role focused on real-time dashboards and DeFi protocols.",
+      "strengths": [
+        "Experience with top-tier companies",
+        "Strong background in AI/ML and DevOps",
+        "Solid educational foundation"
+      ],
+      "concerns": [
+        "Lack of specific frontend skills required for the role",
+        "Limited experience with real-time dashboards and DeFi protocols"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "DILEEP Kumaraswamy",
+      "linkedin_url": "https://www.linkedin.com/in/dileep-kumaraswamy-68290b26",
+      "headline": "Technical Program Manager | Ex Facebook Google Qualcomm | Software, Infra, Embedded Systems, Cloud Compute, Automation, CI CD, Generative AI, ML, Data Engineering, Data Analysis",
+      "current_role": "Unknown at Apple",
+      "location": "San Diego Metropolitan Area",
+      "is_open_to_work": true,
+      "classification": "MID",
+      "final_score": 58.1,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 41,
+          "weighted": 12.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Dileep Kumaraswamy has a strong background in technical program management and experience with reputable tech companies. However, there is a significant gap in the specific frontend engineering skills and domain experience required for this role.",
+      "strengths": [
+        "Experience with reputable tech companies",
+        "Strong technical program management skills",
+        "Background in automation and process improvement"
+      ],
+      "concerns": [
+        "Lack of specific frontend engineering skills",
+        "No evidence of relevant domain experience in crypto or DeFi",
+        "No verifiable code contributions or portfolio"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Eduardo Janicas",
+      "linkedin_url": "https://www.linkedin.com/in/edujanicas",
+      "headline": "Building Solutions Engineering at Payrails | Series A | ex-Stripe | ex-Amazon",
+      "current_role": "Unknown at Payrails",
+      "location": "London Area, United Kingdom",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 57.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Eduardo Janicas has a strong background with reputable companies like Stripe and AWS, indicating solid engineering experience. However, there is a lack of specific experience with the required technologies and problem spaces for this role.",
+      "strengths": [
+        "Experience with top-tier tech companies",
+        "Leadership in integration engineering",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of specific experience with required frontend technologies",
+        "No evidence of real-time dashboard development",
+        "Limited domain experience in crypto or DeFi"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "Mohib Abdul Wasay",
+      "linkedin_url": "https://www.linkedin.com/in/mohibwasay",
+      "headline": "Software Engineer | Software Architect | React | Node.js | React Native | Nest.js | Python | AWS | Kubernetes | Terraform",
+      "current_role": "Unknown at CHARGE-V",
+      "location": "Greater Munich Metropolitan Area",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 57.1,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 41,
+          "weighted": 12.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Mohib Abdul Wasay has a solid background in software engineering with experience at a Tier-1 company. However, there is limited evidence of specific skills required for the role, such as real-time dashboard development and DeFi experience.",
+      "strengths": [
+        "Experience at Amazon",
+        "Stable career trajectory",
+        "Bachelor's in Computer Science"
+      ],
+      "concerns": [
+        "Lack of specific technical metrics",
+        "No verifiable code contributions",
+        "Limited evidence of domain experience in DeFi or real-time systems"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Shashank Rao",
+      "linkedin_url": "https://www.linkedin.com/in/shashankrao-uta",
+      "headline": "Senior SDE at Dell with MS in Business Analytics, Texas Red McCombs School of Business @ UT Austin | VTU '22 | AIESECer | Tech, Data & Gen AI ML LLM and AI Servers ",
+      "current_role": "Unknown at Dell Technologies",
+      "location": "United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 54.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 41,
+          "weighted": 12.3
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Shashank Rao has a strong background with reputable employers and a solid educational foundation. However, his experience does not directly align with the specific technical skills and domain experience required for the Frontend Engineer role focused on real-time dashboards and DeFi protocols.",
+      "strengths": [
+        "Experience with large tech companies",
+        "Solid educational background",
+        "Experience in automation and machine learning"
+      ],
+      "concerns": [
+        "Lack of specific frontend skills like React and TypeScript",
+        "No evidence of experience with real-time dashboards or DeFi",
+        "Limited evidence of code quality and open-source contributions"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "John S.",
+      "linkedin_url": "https://www.linkedin.com/in/johndspence",
+      "headline": "Sr. Geospatial Data Engineer @ Amazon",
+      "current_role": "Unknown at Amazon",
+      "location": "Greater Seattle Area",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 53.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "John S. has a strong background in GIS and stable career tenure at reputable companies like Amazon. However, he lacks the specific frontend skills and domain experience required for this role.",
+      "strengths": [
+        "Stable career tenure",
+        "Experience at a Tier-1 company",
+        "Leadership in GIS projects"
+      ],
+      "concerns": [
+        "Lack of relevant frontend skills",
+        "No evidence of domain experience in crypto or DeFi",
+        "No verifiable code contributions"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Arun Gupta",
+      "linkedin_url": "https://www.linkedin.com/in/arunpgupta",
+      "headline": "DevEx Executive: skilled at growing developer communities from 0 \u2192 millions, with awareness, adoption,  engagement, retention, monetization, and advocacy. Mentoring large teams and KPI-driven processes.",
+      "current_role": "Unknown at Developer Relations Foundation",
+      "location": "San Jose, California, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 52.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Arun Gupta is a highly experienced leader in developer relations and community building but lacks the specific technical skills and experience required for the Frontend Engineer role focused on real-time dashboards and DeFi protocols.",
+      "strengths": [
+        "Strong leadership and community building",
+        "Experience with major tech companies",
+        "Reputation in developer advocacy"
+      ],
+      "concerns": [
+        "Lack of specific frontend engineering skills",
+        "No evidence of relevant technical projects",
+        "Focus on community rather than technical problem-solving"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "Alex Tsankov",
+      "linkedin_url": "https://www.linkedin.com/in/antsankov",
+      "headline": "Senior Machine Learning Operations (MLOps) Engineer at Bloomberg",
+      "current_role": "Unknown at Bloomberg",
+      "location": "New York, New York, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 51.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Alex Tsankov has a strong background in cloud and infrastructure engineering at reputable companies but lacks specific experience in frontend technologies and real-time dashboard development required for this role.",
+      "strengths": [
+        "Experience with reputable companies",
+        "Solid educational background",
+        "Cloud and infrastructure expertise"
+      ],
+      "concerns": [
+        "Lack of frontend technology experience",
+        "No evidence of real-time dashboard development",
+        "Limited public code contributions"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "Anlu Xing",
+      "linkedin_url": "https://www.linkedin.com/in/anlu-xing-067477a4",
+      "headline": "Meta Superintelligence Lab, Llama Research, AI Research Scientist/Machine Learning Engineer Tech Lead at at Meta Superintelligence",
+      "current_role": "Unknown at Meta",
+      "location": "San Francisco Bay Area",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 51.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Anlu Xing has a strong background in AI and machine learning with experience at top-tier tech companies. However, there is a significant gap in the specific frontend skills and domain experience required for this role.",
+      "strengths": [
+        "Experience at top-tier tech companies",
+        "Strong background in AI and machine learning",
+        "Stable career trajectory"
+      ],
+      "concerns": [
+        "Lack of specific frontend skills",
+        "No evidence of relevant domain experience",
+        "No verifiable code contributions"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "Olusegun Abolaji",
+      "linkedin_url": "https://www.linkedin.com/in/olusegun-abolaji-a54b6b50",
+      "headline": "Senior Software Engineer | Roche Diagnostics Operations | Full Stack Development",
+      "current_role": "Unknown at Roche",
+      "location": "Dallas-Fort Worth Metroplex",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 50.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Olusegun Abolaji has experience with reputable companies but lacks specific metrics and evidence of domain expertise in real-time dashboards or DeFi protocols. His skills partially match the requirements, but there is limited evidence of direct experience with the problem space.",
+      "strengths": [
+        "Experience with reputable companies",
+        "Solid educational background",
+        "General software engineering skills"
+      ],
+      "concerns": [
+        "Lack of specific technical metrics",
+        "No evidence of domain expertise in DeFi or real-time systems",
+        "No visible code contributions or portfolio"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "TJ Patel",
+      "linkedin_url": "https://www.linkedin.com/in/tjpat",
+      "headline": "Senior Software Engineer @ Oracle Cloud Infrastructure \u2022 Building Unibox in my free time \u2022 Ex-Amazon",
+      "current_role": "Unknown at Oracle",
+      "location": "Austin, Texas, United States",
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 50.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "TJ Patel has experience with reputable companies but lacks specific skills and domain experience required for the Frontend Engineer role. The candidate's profile does not demonstrate expertise in React, WebSocket, or real-time dashboard development.",
+      "strengths": [
+        "Experience with large tech companies",
+        "Solid educational background"
+      ],
+      "concerns": [
+        "Lack of specific technical skills for the role",
+        "No evidence of relevant domain experience",
+        "No verifiable code contributions"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "Taylor Kaplan",
+      "linkedin_url": "https://www.linkedin.com/in/taylor-kaplan-a4732731",
+      "headline": "Machine Learning Engineer/ Low Latency C++",
+      "current_role": "Unknown at Lightning AI",
+      "location": "Denver, Colorado, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 49.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 61,
+          "weighted": 18.3
+        },
+        "Employer Entity Verification": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Taylor Kaplan has a strong background in low latency systems and machine learning, but lacks direct experience with frontend technologies required for this role. Their experience in high-frequency trading and time-series data is relevant, but the absence of React and TypeScript skills is a significant gap.",
+      "strengths": [
+        "Low latency systems expertise",
+        "Experience with high-frequency trading",
+        "Deep specialization in machine learning"
+      ],
+      "concerns": [
+        "Lack of frontend technology experience",
+        "Short tenure at multiple companies"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "Kevin Lempi",
+      "linkedin_url": "https://www.linkedin.com/in/kevinlempi",
+      "headline": "Senior Data Engineer @ Apply Digital | Data & AI",
+      "current_role": "Unknown at Apply Digital",
+      "location": "Toronto, Ontario, Canada",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 48.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 41,
+          "weighted": 12.3
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 54,
+          "weighted": 13.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Kevin Lempi has a strong background in data engineering but lacks specific experience in frontend technologies and real-time data handling required for this role. His skills and experience do not align well with the requirements for a Frontend Engineer focused on real-time dashboards and DeFi protocols.",
+      "strengths": [
+        "Strong data engineering background",
+        "Experience with cloud platforms",
+        "Proficient in Python and SQL"
+      ],
+      "concerns": [
+        "Lacks frontend engineering experience",
+        "No evidence of real-time data handling",
+        "Limited domain experience in crypto or DeFi"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "Derar Alhussein",
+      "linkedin_url": "https://www.linkedin.com/in/deraralhussein",
+      "headline": "Databricks MVP | O\u2019Reilly Author | Udemy Instructor (100K+ Students) | Ex-Amazon | Lead Data Engineer with 10x Databricks certifications",
+      "current_role": "Unknown at Acadford",
+      "location": "Dubai, United Arab Emirates",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 46.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 65,
+          "weighted": 16.2
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 71,
+          "weighted": 3.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Derar Alhussein is a seasoned data engineer with a strong background in data platforms and education. However, his experience does not align well with the specific frontend engineering requirements of this role.",
+      "strengths": [
+        "Strong data engineering background",
+        "Experience with reputable companies",
+        "Educational credentials"
+      ],
+      "concerns": [
+        "Lack of frontend engineering experience",
+        "No evidence of relevant technical skills",
+        "Limited domain experience in crypto/DeFi"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "Sandip Takale",
+      "linkedin_url": "https://www.linkedin.com/in/sandip-takale-89a2b640",
+      "headline": "Data Engineer at Amazon",
+      "current_role": "Unknown at Amazon",
+      "location": "India",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 44.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 10,
+          "weighted": 3.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Sandip Takale has a strong background in data engineering at a reputable company but lacks the specific frontend skills and experience required for this role. His experience does not align with the real-time dashboard and DeFi protocol requirements.",
+      "strengths": [
+        "Stable tenure at a reputable company",
+        "Strong data engineering background",
+        "Bachelor's degree in a relevant field"
+      ],
+      "concerns": [
+        "Lack of frontend-specific skills",
+        "No evidence of relevant domain experience",
+        "No verifiable code contributions"
+      ]
+    },
+    {
+      "rank": 23,
+      "name": "Jim McMaster",
+      "linkedin_url": "https://www.linkedin.com/in/jimmcmaster",
+      "headline": "Java Software Engineer",
+      "current_role": "Unknown at GEICO",
+      "location": "Boulder, Colorado, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 43.3,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 70,
+          "weighted": 17.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 86,
+          "weighted": 4.3
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Jim McMaster has a strong educational background but lacks the specific technical skills and domain experience required for the Frontend Engineer role. His experience does not align with the real-time dashboard and DeFi protocol requirements of the position.",
+      "strengths": [
+        "Strong educational background",
+        "Experience with recognized companies"
+      ],
+      "concerns": [
+        "Lack of relevant technical skills",
+        "No evidence of domain experience in crypto or DeFi"
+      ]
+    },
+    {
+      "rank": 24,
+      "name": "Saad Hamid",
+      "linkedin_url": "https://www.linkedin.com/in/saadhamid",
+      "headline": "Regional Lead - Developer Ecosystem @Google",
+      "current_role": "Unknown at Google",
+      "location": "Singapore, Singapore",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 37.5,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 50,
+          "weighted": 12.5
+        },
+        "Code & Contribution Quality": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Saad Hamid has a strong background in ecosystem development and leadership at Google but lacks the specific technical skills and experience required for the Frontend Engineer role focused on real-time dashboards and DeFi protocols.",
+      "strengths": [
+        "Leadership experience",
+        "Ecosystem development",
+        "Stable career at Google"
+      ],
+      "concerns": [
+        "Lack of specific technical skills",
+        "No evidence of coding experience",
+        "No experience with real-time dashboards or DeFi protocols"
+      ]
+    },
+    {
+      "rank": 25,
+      "name": "Chris Ryan",
+      "linkedin_url": "https://www.linkedin.com/in/chrisr98008",
+      "headline": "Modern C++/Software Engineer \u2022\u2022 WG21/ISO-Cpp Standards",
+      "current_role": "Unknown at Consultant/Modern C++, (Retired)",
+      "location": "Desert Hot Springs, California, United States",
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 19.1,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 20,
+          "weighted": 6.0
+        },
+        "Employer Entity Verification": {
+          "score": 0,
+          "weighted": 0.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 30,
+          "weighted": 7.5
+        },
+        "Code & Contribution Quality": {
+          "score": 20,
+          "weighted": 3.0
+        },
+        "Educational Foundation": {
+          "score": 51,
+          "weighted": 2.6
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Chris Ryan's experience is heavily focused on C++ and standards work, with little alignment to the specific frontend technologies and domain experience required for this role. The candidate lacks relevant skills in React, WebSocket, and TypeScript, as well as experience in real-time dashboards or DeFi protocols.",
+      "strengths": [
+        "Deep expertise in C++",
+        "Experience with standards committees",
+        "Public speaking and leadership"
+      ],
+      "concerns": [
+        "Lack of relevant frontend skills",
+        "No experience with real-time dashboards or DeFi",
+        "Unverifiable employer history"
+      ]
+    }
+  ]
+}

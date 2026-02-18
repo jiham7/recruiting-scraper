@@ -1,0 +1,433 @@
+{
+  "metadata": {
+    "job_title": "Backend Engineer",
+    "generated_at": "2026-02-14T19:22:49.177756",
+    "total_evaluated": 6,
+    "solid_count": 0,
+    "mid_count": 5,
+    "hard_pass_count": 1
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "James Doucette",
+      "linkedin_url": "https://www.linkedin.com/in/jamesjdoucette",
+      "headline": "Software Engineer",
+      "current_role": "Unknown at Atomic Invest",
+      "location": "Seattle, Washington, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 70.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 78,
+          "weighted": 23.4
+        },
+        "Employer Entity Verification": {
+          "score": 88,
+          "weighted": 22.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 44,
+          "weighted": 11.0
+        },
+        "Code & Contribution Quality": {
+          "score": 65,
+          "weighted": 9.8
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "James is a strong backend engineer with hands-on experience building and operating cloud-native, high-impact backend systems (Golang, Postgres, Kubernetes, CI/CD, observability). He aligns well with the role's core requirements but has shorter tenures and limited public code/OSS presence.",
+      "strengths": [
+        "Proven experience building and operating production backend systems at scale (portfolio engine managing $1.9B assets).",
+        "Strong cloud-native and infra skills: Kubernetes/EKS, Terraform, CI/CD, observability (Datadog, monitoring).",
+        "Practical experience across backend languages (Golang, Python, Java) and database/API work (Postgres, REST/gRPC)."
+      ],
+      "concerns": [
+        "Multiple short tenures reduce signal on long-term ownership and stability in a single codebase or team.",
+        "Limited publicly verifiable code or open-source contributions to evaluate code quality and style directly."
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Sam McCord",
+      "linkedin_url": "https://www.linkedin.com/in/sam-mccord",
+      "headline": "Senior Software Engineer \ud83e\udd19",
+      "current_role": "Unknown at Coinbase Developer Platform",
+      "location": "Denver Metropolitan Area",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 63.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 35,
+          "weighted": 10.5
+        },
+        "Employer Entity Verification": {
+          "score": 90,
+          "weighted": 22.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 67,
+          "weighted": 16.8
+        },
+        "Code & Contribution Quality": {
+          "score": 70,
+          "weighted": 10.5
+        },
+        "Educational Foundation": {
+          "score": 70,
+          "weighted": 3.5
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Sam is a strong backend/platform engineer with substantial TypeScript and platform experience and additional Golang skills. He fits well for cloud-native backend roles that require API design, CI/CD, and performance troubleshooting, though there is limited evidence of quantified backend/Golang production impact and little direct AI/biometrics experience.",
+      "strengths": [
+        "Proven platform & SDK experience (TypeScript, schema-driven APIs, CI/CD, Kubernetes)",
+        "Worked at reputable engineering organizations (Infura, Coinbase-related role, ShapeShift)",
+        "Experience across full-stack and backend tooling\u2014good integration with frontend teams and developer experience focus"
+      ],
+      "concerns": [
+        "Sparse falsifiable technical metrics (no quantified latency/throughput, cost or user impact)",
+        "Limited explicit evidence of large-scale Golang backend systems, database design/migrations, or AI/biometrics/privacy domain experience"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Chen Yu",
+      "linkedin_url": "https://www.linkedin.com/in/chen-yu-039192198",
+      "headline": "Software Engineer at Circle",
+      "current_role": "Unknown at Circle",
+      "location": "Allen, Texas, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 55.8,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 55,
+          "weighted": 16.5
+        },
+        "Employer Entity Verification": {
+          "score": 95,
+          "weighted": 23.8
+        },
+        "Career Trajectory & Depth": {
+          "score": 28,
+          "weighted": 7.0
+        },
+        "Code & Contribution Quality": {
+          "score": 30,
+          "weighted": 4.5
+        },
+        "Educational Foundation": {
+          "score": 80,
+          "weighted": 4.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Chen has relevant backend skills (Golang, TypeScript, Python/Java listed) and experience at high-caliber employers including Circle, Meta, and Alibaba, making them a solid technical candidate for a backend engineer role in fintech/blockchain spaces. The main gaps are limited verifiable public code/OSS contributions and short-tenure roles with inconsistent measurable outcomes in recent positions.",
+      "strengths": [
+        "Strong employer background (Circle, Meta, Alibaba) indicating exposure to production-grade systems and processes",
+        "Relevant technology stack: Golang + TypeScript + backend/API and database experience; familiarity with blockchain/crypto (CCTP/Ethereum) aligns with fintech use cases",
+        "Advanced CS education (MS from University of Chicago) supporting theoretical and systems knowledge"
+      ],
+      "concerns": [
+        "Lack of publicly verifiable code/OSS contributions or linked repositories to assess code quality and architecture decisions",
+        "Short and somewhat fragmented tenures and limited quantified outcomes for recent roles make impact and seniority level unclear"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Yash Mittal",
+      "linkedin_url": "https://www.linkedin.com/in/yashmittalz",
+      "headline": "Software Engineer Intern @ Five9 | President, ACM at ASU | Deconstructing System Design, AI Research, Student Leadership, Career Growth & Engineering Mindset daily.",
+      "current_role": "Unknown at Five9",
+      "location": "Cupertino, California, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 51.2,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 50,
+          "weighted": 15.0
+        },
+        "Employer Entity Verification": {
+          "score": 85,
+          "weighted": 21.2
+        },
+        "Career Trajectory & Depth": {
+          "score": 24,
+          "weighted": 6.0
+        },
+        "Code & Contribution Quality": {
+          "score": 40,
+          "weighted": 6.0
+        },
+        "Educational Foundation": {
+          "score": 60,
+          "weighted": 3.0
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Yash is an early-career backend-focused engineer with demonstrable Golang and data-infrastructure experience and strong leadership skills. He shows potential for this Backend Engineer role, particularly on backend scalability and pipeline work, but lacks extensive, verifiable production experience and front-end/TypeScript exposure required by the role.",
+      "strengths": [
+        "Hands-on Golang re-architecture experience and claims of measurable impact (reduced code complexity).",
+        "Strong systems/data-infrastructure orientation (Snowflake, distributed systems exposure) and clear interest in scalable, resilient architectures.",
+        "Leadership and cross-functional collaboration experience (ACM presidency, event organization)."
+      ],
+      "concerns": [
+        "Limited verifiable production tenure and sparse technical artifacts (no public GitHub/OSS evidence provided).",
+        "Missing or limited experience with TypeScript/front-end integration and some specific backend maturity areas (CI/CD, observability, long-term production troubleshooting) in the profile.",
+        "Many claims lack detailed context (load/latency/scale, API design specifics, database migrations), making deeper technical validation necessary during interview."
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Chaitanya Gawande",
+      "linkedin_url": "https://www.linkedin.com/in/chaitanya-gawande",
+      "headline": "Software Engineer | 4 Years of Experience | Backend Engineer | AdTech | ex-PubMatic | Java Developer | Java, Python, Spring, MySQL, Kafka, GoLang, AWS, Distributed Systems | Large-Scale Data Processing | Ads | FinTech",
+      "current_role": "Unknown at Circle",
+      "location": "San Francisco Bay Area",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "MID",
+      "final_score": 51.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 64,
+          "weighted": 19.2
+        },
+        "Employer Entity Verification": {
+          "score": 92,
+          "weighted": 23.0
+        },
+        "Career Trajectory & Depth": {
+          "score": 61,
+          "weighted": 15.2
+        },
+        "Code & Contribution Quality": {
+          "score": 65,
+          "weighted": 9.8
+        },
+        "Educational Foundation": {
+          "score": 75,
+          "weighted": 3.8
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "DEDUCT_POINTS",
+          "reason": "Headline and summary contain many technologies and buzzwords separated by pipes (Java, Python, Spring, MySQL, Kafka, GoLang, AWS, Distributed Systems, Web3, Solidity, etc.), which is a red flag for overselling and reduces signal clarity."
+        }
+      },
+      "summary": "Chaitanya is a strong mid-level backend engineer with practical Golang, Java, cloud, and high-scale backend experience (PubMatic, Circle) and solid API and database skills. Main gaps are limited public code/OSS to review and some overselling in the profile; otherwise a good match for this backend role, especially for cloud-native, high-throughput systems.",
+      "strengths": [
+        "Proven backend experience with Go, Java, REST APIs, and relational databases at scale (PubMatic, Circle).",
+        "Experience building and deploying cloud-native services (Docker, ECS/GitHub Actions) and large-scale data processing systems.",
+        "Domain-relevant exposure to FinTech/payments, adtech, and blockchain interoperability\u2014valuable for backend, payments, or crypto-adjacent systems."
+      ],
+      "concerns": [
+        "Limited visible public repositories or OSS contributions to directly evaluate code quality, testing, and architecture.",
+        "Resume/headline contains many buzzwords and has some short/overlapping stints (study break + brief roles), which warrants clarification on role depth and responsibilities at each employer."
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Roman Dvoskin",
+      "linkedin_url": "https://www.linkedin.com/in/romandvoskin",
+      "headline": "Experienced Backend Software Engineer",
+      "current_role": "Unknown at OnePay",
+      "location": "Boston, Massachusetts, United States",
+      "years_of_experience": null,
+      "is_open_to_work": false,
+      "classification": "HARD_PASS",
+      "final_score": 42.0,
+      "dimension_scores": {
+        "Technical Verification Density": {
+          "score": 30,
+          "weighted": 9.0
+        },
+        "Employer Entity Verification": {
+          "score": 78,
+          "weighted": 19.5
+        },
+        "Career Trajectory & Depth": {
+          "score": 30,
+          "weighted": 7.5
+        },
+        "Code & Contribution Quality": {
+          "score": 15,
+          "weighted": 2.2
+        },
+        "Educational Foundation": {
+          "score": 75,
+          "weighted": 3.8
+        }
+      },
+      "logic_gates": {
+        "Gate 1: Entity Verification Failure": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 2: Experience/Title Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 3: Student-Executive Exclusion": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 4: Tutorial Clone Detection": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 5: Skill-Context Mismatch": {
+          "result": "PASS",
+          "reason": ""
+        },
+        "Gate 6: Profile Overselling": {
+          "result": "PASS",
+          "reason": ""
+        }
+      },
+      "summary": "Roman is a backend-focused engineer with strong exposure to Go/TypeScript and cloud tooling and a Master\u2019s in CS; he has relevant product experience in fintech, health, Web3 and gaming. While he appears technically capable and a good fit for a backend role, the r\u00e9sum\u00e9 lacks quantitative impact metrics and public code artifacts that would strengthen hiring confidence for senior roles.",
+      "strengths": [
+        "Solid backend technology stack (Golang, TypeScript, Node, AWS, Redis, Postgres) matching the role requirements.",
+        "Real product experience across fintech (Circle), health tech, Web3 and high-performance web apps indicating breadth of domain exposure.",
+        "Graduate-level CS education (MS) and hands-on microservices/cloud experience (Docker, AWS, CloudWatch, Grafana)."
+      ],
+      "concerns": [
+        "Resume contains very few falsifiable technical metrics (no latencies, throughput, user counts, or clear before/after impact).",
+        "Lack of public code/OSS contributions and relatively short average tenures make it harder to assess sustained impact and code/architecture quality."
+      ]
+    }
+  ]
+}

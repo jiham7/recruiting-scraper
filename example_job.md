@@ -1,3 +1,5 @@
+Location: New York On Site
+
 ## THE OPPORTUNITY
 
 We're building a standardized market making platform for top Solana projects — think transparent, programmatic liquidity provision at scale. Our system handles native token pools, automated performance tracking, and real-time KPI monitoring with instant refunds when thresholds aren't met. We need a frontend engineer who can architect dashboards and operational tools that process megabits per second of compressed data while maintaining a snappy, responsive experience for both internal operations and client-facing performance monitoring. You'll own significant parts of the frontend architecture for a system that's disrupting how DeFi projects access liquidity.
